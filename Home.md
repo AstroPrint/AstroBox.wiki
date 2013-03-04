@@ -1,1 +1,1 @@
-Welcome to the PrinterWebUI wiki!
+Welcome to the OctoPrint wiki!
