@@ -12,6 +12,8 @@ Tested and works
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
 * RepRapPro Huxley
   * tested by [splitbrain](https://github.com/splitbrain), Raspberry Pi under Raspian, Sprinter Firmware with baudrate of 115200
+ * Printrbot LC
+   * tested by [lthomas987](https://github.com/lthomas987), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 56700
 
 Tested and definitely works not
 -------------------------------
