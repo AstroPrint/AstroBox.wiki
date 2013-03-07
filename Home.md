@@ -1,3 +1,3 @@
 Welcome to the OctoPrint wiki!
 
-* [Supported Printers](Supported Printers)
+* [wiki/Supported Printers](Supported Printers)
