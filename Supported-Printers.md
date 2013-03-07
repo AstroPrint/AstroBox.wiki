@@ -8,6 +8,8 @@ Tested and works
 
 * Ultimaker
   * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200
+* Prusa Iteration 2
+  * tested by [TopherMan](https://github.com/TopherMan), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
 
 Tested and definitely works not
 -------------------------------
