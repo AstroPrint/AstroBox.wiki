@@ -17,7 +17,7 @@ Tested and works
 * Bukobot
    * tested by [whosawhatsis](https://github.com/whosawhatsis), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * MakerGear Prusa
-   * tested by [jasongullickson](https://github.com/jjg), Raspberry Pi under Occidentalis v0.2, Marlin Firmware
+   * tested by [jasongullickson](https://github.com/jjg), Raspberry Pi under Occidentalis v0.2, Marlin Firmware, RAMPS 1.4, 115200 baud.
 
 Tested and definitely works not
 -------------------------------
