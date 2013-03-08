@@ -14,6 +14,8 @@ Tested and works
   * tested by [splitbrain](https://github.com/splitbrain), Raspberry Pi under Raspian, Sprinter Firmware with baudrate of 115200
 * Printrbot LC
    * tested by [lthomas987](https://github.com/lthomas987), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 56700
+* Bukobot
+   * tested by [whosawhatsis](https://github.com/whosawhatsis), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 
 Tested and definitely works not
 -------------------------------
