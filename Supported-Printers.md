@@ -18,6 +18,8 @@ Tested and works
    * tested by [whosawhatsis](https://github.com/whosawhatsis), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * MakerGear Prusa
    * tested by [jasongullickson](https://github.com/jjg), Raspberry Pi under Occidentalis v0.2, Marlin Firmware, RAMPS 1.4, 115200 baud.
+* ORD Bot Hadron
+   * tested by korpx, Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
 
 Tested and definitely works not
 -------------------------------
