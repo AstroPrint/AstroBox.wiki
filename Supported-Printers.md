@@ -20,6 +20,8 @@ Tested and works
    * tested by [jasongullickson](https://github.com/jjg), Raspberry Pi under Occidentalis v0.2, Marlin Firmware, RAMPS 1.4, 115200 baud.
 * ORD Bot Hadron
    * tested by korpx, Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
+* RAMPS electronics with Marlin firmware
+   * Will work with Octoprint regardless of the specific printer model. 250k baud is troublesome for some users, so 115200 baud is recommended. Tested by [imitation](https://github.com/imitation)
 
 Tested and definitely works not
 -------------------------------
