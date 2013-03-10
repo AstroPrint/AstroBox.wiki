@@ -11,7 +11,7 @@ Tested and works
 * Prusa Iteration 2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
 * Prusa I3
-  * tested by [KenKnapp], Debian unstable accessing a RUMBA running Marlin v1.0 with baudrate of 115200.
+  * tested by [KenKnapp](https://github.com/KenKnapp), Debian unstable accessing a RUMBA running Marlin v1.0 with baudrate of 115200.
 * RepRapPro Huxley
   * tested by [splitbrain](https://github.com/splitbrain), Raspberry Pi under Raspian, Sprinter Firmware with baudrate of 115200
 * Printrbot LC
