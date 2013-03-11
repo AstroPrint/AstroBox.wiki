@@ -25,7 +25,7 @@ Tested and works
 * RAMPS electronics with Marlin firmware
    * Will work with Octoprint regardless of the specific printer model. 250k baud is troublesome for some users, so 115200 baud is recommended. Tested by [imitation](https://github.com/imitation)
 * Tantillus
-   * tested by [pokey9000].  Tantillus (printed) with Sanguinololu running Marlin on 1284P, RasPi / Raspian.  250k works but only if autobaud is used.
+   * tested by [pokey9000](https://github.com/pokey9000).  Tantillus (printed) with Sanguinololu running Marlin on 1284P, RasPi / Raspian.  250k works but only if autobaud is used.
 
 Tested and definitely works not
 -------------------------------
