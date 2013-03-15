@@ -1,0 +1,147 @@
+I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbian.org/). I recommend to use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud in all Linux distributions yet (Raspbian being not one of them, at least according to my experience). 
+
+Basic setup
+-----------
+
+For the basic package you'll need Python 2.7 (should be installed by default), pip and a couple of dependencies listed in `requirements.txt`:
+
+    cd ~
+    sudo apt-get install python-pip git
+    git clone https://github.com/foosel/OctoPrint.git
+    cd OctoPrint
+    sudo pip install -r requirements.txt
+
+You should then be able to start the OctoPrint server:
+
+    pi@raspberrypi ~/OctoPrint $ ./run
+     * Running on http://0.0.0.0:5000/
+
+Webcam
+------
+
+If you also want webcam and timelapse support, you'll need to download and compile MJPG-Streamer:
+
+    cd ~
+    sudo apt-get install subversion libjpeg8-dev imagemagick libav-tools
+    wget -Omjpg-streamer.tar.gz http://mjpg-streamer.svn.sourceforge.net/viewvc/mjpg-streamer/mjpg-streamer/?view=tar
+    tar xfz mjpg-streamer.tar.gz
+    cd mjpg-streamer
+    make
+
+This should hopefully run through without any compilation errors. You should then be able to start the webcam server:
+
+    pi@raspberrypi ~/mjpg-streamer $ ./mjpg_streamer -i "./input_uvc.so" -o "./output_http.so"
+    MJPG Streamer Version: svn rev:
+     i: Using V4L2 device.: /dev/video0
+     i: Desired Resolution: 640 x 480
+     i: Frames Per Second.: 5
+     i: Format............: MJPEG
+    [...]
+     o: www-folder-path...: disabled
+     o: HTTP TCP port.....: 8080
+     o: username:password.: disabled
+     o: commands..........: enabled
+
+If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps.
+Open `~/.octoprint/config.yaml` and add the following lines to it:
+
+    webcam:
+      stream: http://<your Raspi's IP>:8080/?action=stream
+      snapshot: http://127.0.0.1:8080/?action=snapshot
+      ffmpeg: /usr/bin/avconv
+
+Restart the OctoPrint server and reload its frontend. You should now see a "Webcam" tab with content.
+
+System commands
+---------------
+
+If you want to be able to shutdown and restart your Pi via the webinterface, you'll first have to add a `sudo` rule
+for the system user OctoPrint is running under (for me that's the default user `pi`):
+
+    pi@raspberrypi ~ $ sudo -s
+    root@raspberrypi:/home/pi# cat > /etc/sudoers.d/octoprint-shutdown
+    pi ALL=NOPASSWD: /sbin/shutdown
+    ^D
+    root@raspberrypi:/home/pi# exit
+
+Then add the following lines to your `~/.octoprint/config.yaml`:
+
+    system:
+      actions:
+      - name: Shutdown
+        command: sudo shutdown -h now
+        action: shutdown
+        confirm: You are about to shutdown the system.
+      - name: Reboot
+        command: sudo shutdown -r now
+        action: reboot
+        confirm: You are about to reboot the system
+
+After restarting and reloading OctoPrint, this should add a System menu to the top right where you'll find the two
+commands. Both are configured to show you a confirmation message before being executed (the `confirm` part) so that
+you'll hopefully not shutdown or reboot your Pi accidentally.
+
+Once everything works, add the startup commands to `/etc/rc.local`.
+
+Make everything accessible on port 80
+-------------------------------------
+
+If you want to have nicer URLs or simply need OctoPrint to run on port 80 (http's default port) due to some network restrictions, I recommend using [HAProxy](http://haproxy.1wt.eu/) as a reverse proxy instead of configuring OctoPrint to run on port 80. This has the following advantages:
+
+  * OctoPrint does not need to run with root privileges, which it would need to to be able to bind to port 80 thanks to Linux privileged port restrictions
+  * You can make `mjpg-streamer` accessible on port 80 as well
+  * You can add authentication to OctoPrint
+  * Depending on the HAProxy version you can also use SSL to access OctoPrint
+
+Setup on Raspbian is as follows:
+
+    pi@raspberrypi ~ $ sudo apt-get install haproxy
+
+I'm using the following configuration in `/etc/haproxy/haproxy.cfg`:
+
+    global
+            maxconn 4096
+            user haproxy
+            group haproxy
+            daemon
+            log 127.0.0.1 local0 debug
+
+    defaults
+            log     global
+            mode    http
+            option  httplog
+            option  dontlognull
+            retries 3
+            option redispatch
+            option http-server-close
+            option forwardfor
+            maxconn 2000
+            timeout connect 5s
+            timeout client  15min
+            timeout server  15min
+
+    frontend public
+            bind *:80
+            use_backend webcam if { path_beg /webcam/ }
+            default_backend octoprint
+
+    backend octoprint
+            reqrep ^([^\ :]*)\ /octoprint/(.*)     \1\ /\2
+            server octoprint1 127.0.0.1:5000
+
+    backend webcam
+            reqrep ^([^\ :]*)\ /webcam/(.*)     \1\ /\2
+            server webcam1  127.0.0.1:8080
+
+This will make OctoPrint accessible under `http://<your Raspi's IP>/` and make mjpg-streamer accessible under `http://<your Raspi's IP>/webcam/`. You'll need to modify `/etc/default/haproxy` to enable HAProxy per default. Just set `ENABLED` to `1`. After that you can start HAProxy by issueing a
+
+    pi@raspberrypi ~ $ sudo service haproxy start
+
+Pointing your browser to `http://<your Raspi's IP>` should greet you with OctoPrint's UI. Now open the settings and switch to the webcam tab or alternatively open `~/.octoprint/config.yaml`. Set the webcam's stream URL from `http://<your Raspi's IP>:8080/?action=stream` to `/webcam/?action=stream` and reload the page.
+
+If everything works you can add the following lines to `~/.octoprint/config.yaml` to make the server bind only to the loopback interface:
+
+    server:
+        host: 127.0.0.1
+
+Restart the server. OctoPrint should still be available on port 80, including the webcam feed (if enabled).
