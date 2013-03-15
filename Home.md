@@ -1,4 +1,12 @@
 Welcome to the OctoPrint wiki!
 
+Hardware
+--------
+
 * [Supported Printers](https://github.com/foosel/OctoPrint/wiki/Supported-Printers)
 * [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work)
+
+Guides
+------
+
+* [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
