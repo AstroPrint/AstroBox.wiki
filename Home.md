@@ -1,5 +1,10 @@
 Welcome to the OctoPrint wiki!
 
+Software
+--------
+
+* [Configuration](https://github.com/foosel/OctoPrint/wiki/Configuration)
+
 Hardware
 --------
 
