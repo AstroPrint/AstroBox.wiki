@@ -81,7 +81,26 @@ After restarting and reloading OctoPrint, this should add a System menu to the t
 commands. Both are configured to show you a confirmation message before being executed (the `confirm` part) so that
 you'll hopefully not shutdown or reboot your Pi accidentally.
 
-Once everything works, add the startup commands to `/etc/rc.local`.
+Automatic start up
+------------------
+
+Until I (or someone else) come around to creating a initscript, you'll have to add the startup commands to `/etc/rc.local` in order to make OctoPrint start up on boot. Create a script `/home/pi/bin/octoprint` with the following contents:
+
+    #!/bin/sh
+    OCTOPRINT_HOME=/home/pi/OctoPrint
+    MJPEG_STREAMER_HOME=/home/pi/mjpg-streamer
+    
+    # start mjpeg streamer
+    $MJPEG_STREAMER_HOME/mjpg_streamer -i "$MJPEG_STREAMER_HOME/input_uvc.so -r SXGA -f 15" -o "$MJPEG_STREAMER_HOME/output_http.so" &
+     
+    # start the webui
+    $OCTOPRINT_HOME/run --daemon start
+
+and then add
+
+    sudo -u pi /home/pi/bin/octoprint
+
+to `/etc/rc.local` (just before the `exit 0`). This makes OctoPrint run under user `pi`.
 
 Make everything accessible on port 80
 -------------------------------------
