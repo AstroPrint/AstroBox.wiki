@@ -96,7 +96,7 @@ Until I (or someone else) come around to creating a initscript, you'll have to a
     # start the webui
     $OCTOPRINT_HOME/run --daemon start
 
-and then add
+make it executable (`chmod +x /home/pi/bin/octoprint`) and then add
 
     sudo -u pi /home/pi/bin/octoprint
 
