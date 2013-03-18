@@ -29,6 +29,10 @@ Tested and works
    * tested by [pokey9000](https://github.com/pokey9000).  Tantillus (printed) with Sanguinololu running Marlin on 1284P, RasPi / Raspian.  250k works but only if autobaud is used.
 * RostockMax
    * tested by [daftscience](https://github.com/daftscience). Raspberry Pi with Raspian, Repetier Firmare on a RAMBo 1.0 board. Used a baudrate of 57600.
+* Kossel 
+   * tested by [mattschoenholz](https://github.com/mattschoenholz). 
+   * Delta fork of Marlin running on Azteeg X3 @ 115200. (https://github.com/jcrocholl/Marlin)
+   * Homing commands dont work properly on Delta - requires homing X/Y first then Z
 
 Tested and definitely works not
 -------------------------------
