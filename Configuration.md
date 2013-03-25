@@ -2,7 +2,8 @@ If not specified via the commandline, the configfile `config.yaml` for OctoPrint
 
 The following example config should explain the available options, most of which can also be configured via the settings dialog within OctoPrint:
 
-    # Use the following settings to configure the serial connection to the printer serial:
+    # Use the following settings to configure the serial connection to the printer 
+    serial:
       # Use the following option to define the default serial port, defaults to unset (= AUTO)
       port: /dev/ttyACM0
 
