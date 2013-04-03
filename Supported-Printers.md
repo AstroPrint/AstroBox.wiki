@@ -15,6 +15,7 @@ Tested and works
   * tested by [xoan](https://github.com/xoan), Arch Linux accesing a Gen7 v1.5 running Teacup Firmware with baudrate of 115200
 * RepRapPro Huxley
   * tested by [splitbrain](https://github.com/splitbrain), Raspberry Pi under Raspian, Sprinter Firmware with baudrate of 115200
+  * tested by [syvic](https://github.com/syvic), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 115200
 * Printrbot LC
    * tested by [lthomas987](https://github.com/lthomas987), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 56700
 * Bukobot
