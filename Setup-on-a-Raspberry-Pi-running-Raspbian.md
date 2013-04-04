@@ -11,6 +11,11 @@ For the basic package you'll need Python 2.7 (should be installed by default), p
     cd OctoPrint
     sudo pip install -r requirements.txt
 
+You may need to add the pi user to the dialout group and tty so that the user can access the serial ports:
+
+    sudo usermod -a -G tty pi
+    sudo usermod -a -G dialout pi
+
 You should then be able to start the OctoPrint server:
 
     pi@raspberrypi ~/OctoPrint $ ./run
