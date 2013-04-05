@@ -5,5 +5,6 @@ If you have webcam in use with `mjpg-streamer` that is not listed here already, 
 # Tested and works
 
 * Logitech Quickcam E3500 on a Raspberry Pi, tested by [foosel](https://github.com/foosel)
+* Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner)
 * Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)
 * PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use ./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so" to start)
