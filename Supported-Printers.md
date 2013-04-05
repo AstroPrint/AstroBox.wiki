@@ -16,6 +16,8 @@ Tested and works
 * RepRapPro Huxley
   * tested by [splitbrain](https://github.com/splitbrain), Raspberry Pi under Raspian, Sprinter Firmware with baudrate of 115200
   * tested by [syvic](https://github.com/syvic), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 115200
+* RepRapPro Mendel
+  * tested by [plex3r](https://github.com/syvic), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 115200, make sure reset jumper is not still in place on electronics ;)
 * Printrbot LC
    * tested by [lthomas987](https://github.com/lthomas987), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 56700
 * Bukobot
