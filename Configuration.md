@@ -151,3 +151,16 @@ The following example config should explain the available options, most of which
         action: shutdown
         command: sudo shutdown -h now
         confirm: You are about to shutdown the system.
+
+    # Use the following settings to enable access control
+    accessControl:
+      # whether to enable access control or not. Defaults to false
+      enabled: true
+
+      # The user manager implementation to use for accessing user information. Currently only a filebased
+      # user manager is implemented which stores configured accounts in a YAML file (Default: users.yaml 
+      # in the default configuration folder, see below)
+      userManager: octoprint.users.FilebasedUserManager
+
+      # The YAML user file to use. If left out defaults to users.yaml in the default configuration folder.
+      userFile: /path/to/users.yaml
