@@ -15,3 +15,4 @@ Guides
 ------
 
 * [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
+* [Configuring Access Control](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control)
