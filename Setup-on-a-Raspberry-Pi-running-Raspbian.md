@@ -57,6 +57,10 @@ Open `~/.octoprint/config.yaml` and add the following lines to it:
 
 Restart the OctoPrint server and reload its frontend. You should now see a "Webcam" tab with content.
 
+Note: Midori will not allow you to see the webcam picture. Chromium works although it is a bit slow. If you want to view the stream on the PI install chrome. It is slow but might be useful for testing or aiming the camera. 
+
+sudo apt-get install chromium-browser
+
 System commands
 ---------------
 
