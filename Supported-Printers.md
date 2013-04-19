@@ -19,9 +19,9 @@ Tested and works
 * RepRapPro Mendel
   * tested by [plex3r](https://github.com/syvic), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 115200, make sure reset jumper is not still in place on electronics ;)
 * Printrbot LC
-   * tested by [lthomas987](https://github.com/lthomas987), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 56700
+   * tested by [lthomas987](https://github.com/lthomas987), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 56700
 * Bukobot
-   * tested by [whosawhatsis](https://github.com/whosawhatsis), Rasberry Pi under Raspian, Marlin Firmware with baudrate of 250000
+   * tested by [whosawhatsis](https://github.com/whosawhatsis), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * MakerGear Prusa
    * tested by [jasongullickson](https://github.com/jjg), Raspberry Pi under Occidentalis v0.2, Marlin Firmware, RAMPS 1.4, 115200 baud.
 * ORD Bot Hadron
@@ -36,6 +36,10 @@ Tested and works
    * tested by [mattschoenholz](https://github.com/mattschoenholz). 
    * [Delta fork of Marlin](https://github.com/jcrocholl/Marlin) running on Azteeg X3 @ 115200.
    * Homing commands dont work properly on Delta - requires homing X/Y first then Z
+* LulzBot AO-101 (MendelMax 1.5)
+   * tested by [orias](https://github.com/orias).
+   * RAMBo, Marlin.
+   * Raspberry Pi, Raspbian @ 115200
 
 Tested and definitely works not
 -------------------------------
