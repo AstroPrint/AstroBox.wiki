@@ -40,6 +40,10 @@ Tested and works
    * tested by [orias](https://github.com/orias).
    * RAMBo, Marlin.
    * Raspberry Pi, Raspbian @ 115200
+* [SmoothieBoard](http://smoothieware.org/smoothieboard) on [Aluminatus](http://trinitylabs.com/pages/aluminatus-overview)
+   * tested by [arthurwolf](https://github.com/arthurwolf/)
+   * Smoothieboard, Smoothie firmware
+   * EEEPC, Lubuntu @ Doesn't matter, USB/ACM, USB is the limit
 
 Tested and definitely works not
 -------------------------------
