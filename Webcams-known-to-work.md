@@ -7,5 +7,6 @@ If you have webcam in use with `mjpg-streamer` that is not listed here already, 
 * Creative Live Cam Optia AF on Raspberry Pi, tested by [daprice](https://github.com/daprice) (only seems to work at 30fps and does not work with a USB hub)
 * Logitech Quickcam E3500 on a Raspberry Pi, tested by [foosel](https://github.com/foosel)
 * Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner)
+* Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes)
 * Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)
 * PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use ./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so" to start)
