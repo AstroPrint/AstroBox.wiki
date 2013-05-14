@@ -4,7 +4,7 @@ If you have webcam in use with `mjpg-streamer` that is not listed here already, 
 
 # Tested and works
 * IP Camera (adding your external ip address and port into the stream url (e.g http://224.127.1323.151:82/nphMotionJpeg?Resolution=640x480)tested by [LocalSpice](https://github.com/LocalSpice)    
-* Creative Live Cam Optia AF on Raspberry Pi, tested by [daprice](https://github.com/daprice) (only seems to work at 30fps and does not work with a USB hub)
+* Creative Live Cam Optia AF on Raspberry Pi, tested by [daprice](https://github.com/daprice) (only seems to work at 10-30fps and may not work with certain USB hubs)
 * Logitech Quickcam E3500 on a Raspberry Pi, tested by [foosel](https://github.com/foosel)
 * Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner)
 * Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes)
