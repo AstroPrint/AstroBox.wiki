@@ -173,3 +173,31 @@ If everything works you can add the following lines to `~/.octoprint/config.yaml
         host: 127.0.0.1
 
 Restart the server. OctoPrint should still be available on port 80, including the webcam feed (if enabled).
+
+### User authentication
+If you feel the need to password-protect your OctoPrint installation for any reason, I use the following HAProxy config (beginning at the line `frontend public`) as an alternative to OctoPrint's (still in development) [access control](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control):
+
+    frontend public
+        bind *:80
+        use_backend webcam if { path_beg /webcam/ }
+        use_backend octoprint_socket if { path_beg /socket.io/ }
+        default_backend octoprint
+
+    backend octoprint
+        reqrep ^([^\ :]*)\ /octoprint/(.*)     \1\ /\2
+        server octoprint1 127.0.0.1:5000
+        acl AuthOkay http_auth(L1)
+        http-request auth realm octoprint if !AuthOkay
+
+    backend octoprint_socket
+        reqrep ^([^\ :]*)\ /octoprint/(.*)     \1\ /\2
+        server octoprint1 127.0.0.1:5000
+
+    backend webcam
+        reqrep ^([^\ :]*)\ /webcam/(.*)     \1\ /\2
+        server webcam1  127.0.0.1:8080
+
+    userlist L1
+        group G1
+
+        user yourusername insecure-password yourpassword groups G1
