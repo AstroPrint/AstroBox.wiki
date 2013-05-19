@@ -48,7 +48,7 @@ This should hopefully run through without any compilation errors. You should the
      o: commands..........: enabled
 
 If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps.
-Open `~/.octoprint/config.yaml` and add the following lines to it:
+Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add the following lines to it:
 
     webcam:
       stream: http://<your Raspi's IP>:8080/?action=stream
@@ -73,7 +73,7 @@ for the system user OctoPrint is running under (for me that's the default user `
     ^D
     root@raspberrypi:/home/pi# exit
 
-Then add the following lines to your `~/.octoprint/config.yaml`:
+Then add the following lines to your `~/.octoprint/config.yaml` (just create it if it doesn't exist yet):
 
     system:
       actions:
@@ -167,7 +167,7 @@ This will make OctoPrint accessible under `http://<your Raspi's IP>/` and make m
 
 Pointing your browser to `http://<your Raspi's IP>` should greet you with OctoPrint's UI. Now open the settings and switch to the webcam tab or alternatively open `~/.octoprint/config.yaml`. Set the webcam's stream URL from `http://<your Raspi's IP>:8080/?action=stream` to `/webcam/?action=stream` (leave the `snapshotUrl` at `http://127.0.0.1:8080/?action=snapshot`!) and reload the page.
 
-If everything works you can add the following lines to `~/.octoprint/config.yaml` to make the server bind only to the loopback interface:
+If everything works you can add the following lines to `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) to make the server bind only to the loopback interface:
 
     server:
         host: 127.0.0.1
