@@ -125,7 +125,7 @@ Setup on Raspbian is as follows:
 
     pi@raspberrypi ~ $ sudo apt-get install haproxy
 
-I'm using the following configuration in `/etc/haproxy/haproxy.cfg`: 
+I'm using the following configuration in `/etc/haproxy/haproxy.cfg`: to edit the file type `sudo nano /etc/haproxy/haproxy.cfg` delete everything in this file then copy and paste lines below. Once completed do CTRL X then type Y and then hit enter.     
 
     global
             maxconn 4096
@@ -161,7 +161,7 @@ I'm using the following configuration in `/etc/haproxy/haproxy.cfg`:
             reqrep ^([^\ :]*)\ /webcam/(.*)     \1\ /\2
             server webcam1  127.0.0.1:8080
 
-This will make OctoPrint accessible under `http://<your Raspi's IP>/` and make mjpg-streamer accessible under `http://<your Raspi's IP>/webcam/`. You'll need to modify `/etc/default/haproxy` to enable HAProxy per default. Just set `ENABLED` to `1`. After that you can start HAProxy by issueing a
+This will make OctoPrint accessible under `http://<your Raspi's IP>/` and make mjpg-streamer accessible under `http://<your Raspi's IP>/webcam/`. You'll also need to modify `/etc/default/haproxy` the do this type `sudo nano /etc/default/haproxy` now enable HAProxy Just set `ENABLED` to `1`. Once completed do CTRL X then type Y and then hit enter. After that you can start HAProxy by issuing the following command
 
     pi@raspberrypi ~ $ sudo service haproxy start
 
