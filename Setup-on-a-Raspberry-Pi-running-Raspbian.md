@@ -163,7 +163,7 @@ I'm using the following configuration in `/etc/haproxy/haproxy.cfg`: to edit the
 
 This will make OctoPrint accessible under `http://<your Raspi's IP>/` and make mjpg-streamer accessible under `http://<your Raspi's IP>/webcam/`. You'll also need to modify `/etc/default/haproxy` the do this type `sudo nano /etc/default/haproxy` now enable HAProxy Just set `ENABLED` to `1`. Once completed do CTRL X then type Y and then hit enter. After that you can start HAProxy by issuing the following command
 
-    pi@raspberrypi ~ $ sudo service haproxy start
+   `sudo service haproxy start`
 
 Pointing your browser to `http://<your Raspi's IP>` should greet you with OctoPrint's UI. Now open the settings and switch to the webcam tab or alternatively open `~/.octoprint/config.yaml`. Set the webcam's stream URL from `http://<your Raspi's IP>:8080/?action=stream` to `/webcam/?action=stream` (leave the `snapshotUrl` at `http://127.0.0.1:8080/?action=snapshot`!) and reload the page.
 
