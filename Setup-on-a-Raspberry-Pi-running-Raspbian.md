@@ -3,7 +3,7 @@ I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbia
 Basic setup
 -----------
 
-For the basic package you'll need Python 2.7 (should be installed by default), pip and a couple of dependencies listed in `requirements.txt`:
+For the basic package you'll need Python 2.7 (should be installed by default), pip and a couple of dependencies listed in `requirements.txt`:  
 
     cd ~
     sudo apt-get install python-pip git
@@ -73,7 +73,7 @@ for the system user OctoPrint is running under (for me that's the default user `
     ^D
     root@raspberrypi:/home/pi# exit
 
-Then add the following lines to your `~/.octoprint/config.yaml` (just create it if it doesn't exist yet):
+Then add the following lines to your `~/.octoprint/config.yaml`  type `sudo nano ~/.octoprint/config.yaml` then copy and paste the lines below Once done do ctrl X and then type Y and ente(if it doesn't exist yet it will be created):
 
     system:
       actions:
@@ -93,7 +93,7 @@ you'll hopefully not shutdown or reboot your Pi accidentally.
 Automatic start up
 ------------------
 
-Until I (or someone else) come around to creating a initscript, you'll have to add the startup commands to `/etc/rc.local` in order to make OctoPrint start up on boot. Create a script `/home/pi/bin/octoprint` with the following contents:
+Until I (or someone else) come around to creating a initscript, you'll have to add the startup commands to `/etc/rc.local` in order to make OctoPrint start up on boot. Create a script `/home/pi/bin/octoprint` with the following contents: To make script type `sudo mkdir /home/pi/bin` then type `sudo nano /home/pi/bin/octoprint` copy and paste lines below. Once completed do ctrl X and then type Y to save 
 
     #!/bin/sh
     OCTOPRINT_HOME=/home/pi/OctoPrint
@@ -105,11 +105,11 @@ Until I (or someone else) come around to creating a initscript, you'll have to a
     # start the webui
     $OCTOPRINT_HOME/run --daemon start
 
-make it executable (`chmod +x /home/pi/bin/octoprint`) and then add
+make it executable (`sudo chmod +x /home/pi/bin/octoprint`) and then add
 
     sudo -u pi /home/pi/bin/octoprint
 
-to `/etc/rc.local` (just before the `exit 0`). This makes OctoPrint run under user `pi`.
+to `/etc/rc.local` the add this line type `sudo nano/etc/rc.local` (put the above line just before the `exit 0`). This makes OctoPrint run under user `pi`.
 
 Make everything accessible on port 80
 -------------------------------------
@@ -125,7 +125,7 @@ Setup on Raspbian is as follows:
 
     pi@raspberrypi ~ $ sudo apt-get install haproxy
 
-I'm using the following configuration in `/etc/haproxy/haproxy.cfg`:
+I'm using the following configuration in `/etc/haproxy/haproxy.cfg`: 
 
     global
             maxconn 4096
