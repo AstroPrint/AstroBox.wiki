@@ -167,7 +167,7 @@ This will make OctoPrint accessible under `http://<your Raspi's IP>/` and make m
 
 Pointing your browser to `http://<your Raspi's IP>` should greet you with OctoPrint's UI. Now open the settings and switch to the webcam tab or alternatively open `~/.octoprint/config.yaml`. Set the webcam's stream URL from `http://<your Raspi's IP>:8080/?action=stream` to `/webcam/?action=stream` (leave the `snapshotUrl` at `http://127.0.0.1:8080/?action=snapshot`!) and reload the page.
 
-If everything works you can add the following lines to `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) to make the server bind only to the loopback interface:
+If everything works you can add the following lines to `~/.octoprint/config.yaml` type `sudo nano ~/.octoprint/config.yaml` Once completed do CTRL X then type Y and then hit enter.(just create it if it doesn't exist yet) to make the server bind only to the loopback interface:
 
     server:
         host: 127.0.0.1
