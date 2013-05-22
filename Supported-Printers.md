@@ -44,6 +44,9 @@ Tested and works
    * tested by [arthurwolf](https://github.com/arthurwolf/)
    * Smoothieboard, Smoothie firmware
    * EEEPC, Lubuntu @ Doesn't matter, USB/ACM, USB is the limit
+* Solidoodle 2
+   * tested by [pesce](https://github.com/pesce) Raspberry Pi under Raspbian, Marlin firmware with baudrate of auto
+   * didn't work for me if I selected the baudrate
 
 Tested and definitely works not
 -------------------------------
