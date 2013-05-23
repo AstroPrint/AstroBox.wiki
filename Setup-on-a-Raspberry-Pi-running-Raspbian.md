@@ -1,3 +1,19 @@
+**Important:** This guide expects you to have a basic grasp of the Linux command line. In order to follow it you'll need to know
+
+  * how to issue commands on the shell,
+  * how to edit a text file from the command line,
+  * what the difference is between your user account (e.g. `pi`) and the superuser account `root` and
+  * how to use the Internet to help you if you run into problems.
+
+Ideally you'll also know
+
+  * how to SSH into your Pi (so you don't need to also attach keyboard and monitor) and
+  * how to use Git.
+
+This is **not** a "Linux for Beginners guide", those can be found for example [here](http://elinux.org/RPi_Beginners) and [here](http://linuxcommand.org/learning_the_shell.php). For some Git basics please take a look [here](http://rogerdudler.github.io/git-guide/).
+
+***
+
 I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbian.org/). I recommend to use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud in all Linux distributions yet (Raspbian being not one of them, at least according to my experience). 
 
 Basic setup
