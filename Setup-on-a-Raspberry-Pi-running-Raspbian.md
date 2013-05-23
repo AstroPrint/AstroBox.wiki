@@ -29,14 +29,14 @@ In order to update your installation to the current status from the repository, 
     git pull
     sudo pip install -r requirements.txt
 
-If you want to switch to a different branch, e.g. ''devel'' or a feature branch, perform the following commands:
+If you want to switch to a different branch, e.g. `devel` or a feature branch, perform the following commands:
 
     cd ~/OctoPrint/
     git pull
     git checkout <branch>
     sudo pip install -r requirements.txt
 
-The stable branch is ''master'', the development branch is ''devel'', feature branches vary depending on the current development focus.
+The stable branch is `master`, the development branch is `devel`, feature branches vary depending on the current development focus.
 
 Webcam
 ------
