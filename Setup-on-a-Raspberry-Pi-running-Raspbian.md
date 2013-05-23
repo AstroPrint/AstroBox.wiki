@@ -21,6 +21,23 @@ You should then be able to start the OctoPrint server:
     pi@raspberrypi ~/OctoPrint $ ./run
      * Running on http://0.0.0.0:5000/
 
+### Updating
+
+In order to update your installation to the current status from the repository, perform the following steps:
+
+    cd ~/OctoPrint/
+    git pull
+    sudo pip install -r requirements.txt
+
+If you want to switch to a different branch, e.g. ''devel'' or a feature branch, perform the following commands:
+
+    cd ~/OctoPrint/
+    git pull
+    git checkout <branch>
+    sudo pip install -r requirements.txt
+
+The stable branch is ''master'', the development branch is ''devel'', feature branches vary depending on the current development focus.
+
 Webcam
 ------
 
