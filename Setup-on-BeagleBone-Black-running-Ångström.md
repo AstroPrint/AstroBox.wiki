@@ -2,12 +2,12 @@
 
   * how to issue commands on the shell,
   * how to edit a text file from the command line,
-  * what the difference is between your user account (e.g. `pi`) and the superuser account `root` and
+  * what the difference is between your user account (e.g. `octo`) and the superuser account `root` and
   * how to use the Internet to help you if you run into problems.
 
 Ideally you'll also know
 
-  * how to SSH into your Pi (so you don't need to also attach keyboard and monitor) and
+  * how to SSH into your BBB (so you don't need to also attach keyboard and monitor) and
   * how to use Git.
 
 This is **not** a "Linux for Beginners guide", those can be found for example [here](http://elinux.org/RPi_Beginners) and [here](http://linuxcommand.org/learning_the_shell.php). For some Git basics please take a look [here](http://rogerdudler.github.io/git-guide/).
@@ -104,7 +104,7 @@ This should hopefully run through without any compilation errors. You should the
      o: username:password.: disabled
      o: commands..........: enabled
 
-If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps.
+If you now point your browser to `http://<your BBB's IP>:8080/?action=stream`, you should see a moving picture at 5fps.
 
 ----
 
@@ -115,7 +115,7 @@ If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`,
 Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add the following lines to it:
 
     webcam:
-      stream: http://<your Raspi's IP>:8080/?action=stream
+      stream: http://<your BBB's IP>:8080/?action=stream
       snapshot: http://127.0.0.1:8080/?action=snapshot
       ffmpeg: /usr/bin/ffmpeg
 
