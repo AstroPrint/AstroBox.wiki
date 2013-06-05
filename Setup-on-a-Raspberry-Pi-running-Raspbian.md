@@ -66,9 +66,13 @@ If you also want webcam and timelapse support, you'll need to download and compi
     cd mjpg-streamer
     make
 
-This should hopefully run through without any compilation errors. You should then be able to start the webcam server:
+This should hopefully run through without any compilation errors. You should then be able to start the webcam server using:
 
-    pi@raspberrypi ~/mjpg-streamer $ ./mjpg_streamer -i "./input_uvc.so" -o "./output_http.so"
+    ~/mjpg-streamer
+    ./mjpg_streamer -i "./input_uvc.so" -o "./output_http.so"
+
+This should give the following output:
+
     MJPG Streamer Version: svn rev:
      i: Using V4L2 device.: /dev/video0
      i: Desired Resolution: 640 x 480
@@ -79,6 +83,10 @@ This should hopefully run through without any compilation errors. You should the
      o: HTTP TCP port.....: 8080
      o: username:password.: disabled
      o: commands..........: enabled
+
+When your using a PS3 Eye you need to force the YUV mode, by using the following start command:
+    ~/mjpg-streamer
+    ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
 
 If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps.
 Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add the following lines to it:
