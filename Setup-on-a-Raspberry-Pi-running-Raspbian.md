@@ -85,6 +85,7 @@ This should give the following output:
      o: commands..........: enabled
 
 When your using a PS3 Eye you need to force the YUV mode, by using the following start command:
+
     ~/mjpg-streamer
     ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
 
