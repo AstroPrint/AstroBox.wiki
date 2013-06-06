@@ -47,6 +47,8 @@ Tested and works
 * Solidoodle 2
    * tested by [pesce](https://github.com/pesce) Raspberry Pi under Raspbian, Marlin firmware with baudrate of auto
    * didn't work for me if I selected the baudrate
+* Mendel90
+   * tested by [Learn3DP](https://github.com/Learn3DP), Raspberry Pi under Raspian, Marlin Firmware on a Melzi board with baudrate set to AUTO (250000), through the chrome web browser on an iPad Mini
 
 Tested and definitely works not
 -------------------------------
