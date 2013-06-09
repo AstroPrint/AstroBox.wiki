@@ -68,7 +68,6 @@ If you also want webcam and timelapse support, you'll need to download and compi
 
 This should hopefully run through without any compilation errors. You should then be able to start the webcam server using:
 
-    ~/mjpg-streamer
     ./mjpg_streamer -i "./input_uvc.so" -o "./output_http.so"
 
 This should give the following output:
@@ -86,7 +85,6 @@ This should give the following output:
 
 When your using a PS3 Eye you need to force the YUV mode, by using the following start command:
 
-    ~/mjpg-streamer
     ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
 
 If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps.
