@@ -34,15 +34,30 @@ The following example config should explain the available options, most of which
 
       # The bitrate to use for rendering the timelapse video. This gets directly passed to ffmpeg.
       bitrate: 5000k
+      
+      # Whether to include a "created with OctoPrint" watermark in the generated timelapse movies
+      watermark: true
 
     # Use the following settings to enable or disable OctoPrint features
     feature:
       # Whether to enable the gcode viewer in the UI or not
       gCodeVisualizer: true
 
-      # Specified whether OctoPrint should wait for the start response from the printer before trying to send commands
-      # during connect
+      # Specifies whether OctoPrint should wait for the start response from the printer before trying to send commands
+      # during connect. Can be useful if you experience timeouts during connection with defined
+      # port and baudrate, e.g. on Solidoodle
       waitForStartOnConnect: false
+
+      # Specifies whether OctoPrint should send linenumber + checksum with every command. Needed for
+      # successful communication with Repetier firmware
+      alwaysSendChecksum: false
+
+      # Specifies whether OctoPrint should prefix M110 commands with the line number to which to reset
+      # reset the printer. Needed for successful communication with Repetier firmware
+      resetLineNumbersWithPrefixedN: false
+
+      # Specifies whether support for SD printing and file management should be enabled
+      sdSupport: true
 
     # Use the following settings to set custom paths for folders used by OctoPrint
     folder:
@@ -59,6 +74,10 @@ The following example config should explain the available options, most of which
 
       # Absolute path where to store log files. Defaults to the logs folder in the OctoPrint settings dir
       logs: /path/to/logs/folder
+
+      # Absolute path to the virtual printer's simulated SD card. Only useful for development, just ignore
+      # it otherwise
+      virtualSd: /path/to/virtualSd/folder
 
     # Use the following settings to configure temperature profiles which will be displayed in the temperature tab.
     temperature:
