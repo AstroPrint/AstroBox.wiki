@@ -88,6 +88,7 @@ When your using a PS3 Eye you need to force the YUV mode, by using the following
     ./mjpg_streamer -i "./input_uvc.so -y" -o "./output_http.so" 
 
 If you now point your browser to `http://<your Raspi's IP>:8080/?action=stream`, you should see a moving picture at 5fps.
+
 Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add the following lines to it:
 
     webcam:
@@ -99,7 +100,7 @@ Restart the OctoPrint server and reload its frontend. You should now see a "Webc
 
 Note: Midori will not allow you to see the webcam picture. Chromium works although it is a bit slow. If you want to view the stream on the PI install chrome. It is slow but might be useful for testing or aiming the camera. 
 
-sudo apt-get install chromium-browser
+    sudo apt-get install chromium-browser
 
 System commands
 ---------------
@@ -113,7 +114,7 @@ for the system user OctoPrint is running under (for me that's the default user `
     ^D
     root@raspberrypi:/home/pi# exit
 
-Then add the following lines to your `~/.octoprint/config.yaml`  type `sudo nano ~/.octoprint/config.yaml` then copy and paste the lines below. Once completed do CTRL X then type Y and then hit enter(if it doesn't exist yet it will be created):
+Then add the following lines to your `~/.octoprint/config.yaml` (if it doesn't exist yet just create it):
 
     system:
       actions:
@@ -133,7 +134,7 @@ you'll hopefully not shutdown or reboot your Pi accidentally.
 Automatic start up
 ------------------
 
-Until I (or someone else) come around to creating a initscript, you'll have to add the startup commands to `/etc/rc.local` in order to make OctoPrint start up on boot. Create a script `/home/pi/bin/octoprint` with the following contents: To make script type `sudo mkdir /home/pi/bin` then type `sudo nano /home/pi/bin/octoprint` copy and paste lines below.  Once completed do CTRL X then type Y and then hit enter 
+Until I (or someone else) come around to creating a initscript, you'll have to add the startup commands to `/etc/rc.local` in order to make OctoPrint start up on boot. Create a script `/home/pi/bin/octoprint` with the following contents: 
 
     #!/bin/sh
     OCTOPRINT_HOME=/home/pi/OctoPrint
@@ -149,7 +150,7 @@ make it executable (`sudo chmod +x /home/pi/bin/octoprint`) and then add
 
     sudo -u pi /home/pi/bin/octoprint
 
-to `/etc/rc.local` the add this line type `sudo nano /etc/rc.local` (put the above line just before the `exit 0`) Once completed do CTRL X then type Y and then hit enter. This makes OctoPrint run under user `pi`.
+to `/etc/rc.local`.
 
 Make everything accessible on port 80
 -------------------------------------
@@ -165,7 +166,7 @@ Setup on Raspbian is as follows:
 
     pi@raspberrypi ~ $ sudo apt-get install haproxy
 
-I'm using the following configuration in `/etc/haproxy/haproxy.cfg`: to edit the file type `sudo nano /etc/haproxy/haproxy.cfg` delete everything in this file then copy and paste lines below. Once completed do CTRL X then type Y and then hit enter.     
+I'm using the following configuration in `/etc/haproxy/haproxy.cfg`:     
 
     global
             maxconn 4096
@@ -207,15 +208,20 @@ This will make OctoPrint accessible under `http://<your Raspi's IP>/` and make m
 
 Pointing your browser to `http://<your Raspi's IP>` should greet you with OctoPrint's UI. Now open the settings and switch to the webcam tab or alternatively open `~/.octoprint/config.yaml`. Set the webcam's stream URL from `http://<your Raspi's IP>:8080/?action=stream` to `/webcam/?action=stream` (leave the `snapshotUrl` at `http://127.0.0.1:8080/?action=snapshot`!) and reload the page.
 
-If everything works you can add the following lines to `~/.octoprint/config.yaml` type `sudo nano ~/.octoprint/config.yaml` Once completed do CTRL X then type Y and then hit enter.(just create it if it doesn't exist yet) to make the server bind only to the loopback interface:
+If everything works you can add the following lines to `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) to make the server bind only to the loopback interface:
 
     server:
         host: 127.0.0.1
 
 Restart the server. OctoPrint should still be available on port 80, including the webcam feed (if enabled).
 
-### User authentication
-If you feel the need to password-protect your OctoPrint installation for any reason, I use the following HAProxy config (beginning at the line `frontend public`) as an alternative to OctoPrint's [access control](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control):
+User authentication
+-------------------
+
+In order to protect OctoPrint from unauthorized access, you have two options. For OctoPrint's built-in access control, please see [this guide](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control).
+
+If you only need password protection for your OctoPrint instance, not the full-fledged user management
+that the access control feature gives you, you can also make HAProxy do the work for you. Just change the `frontend public` section of your `/etc/haproxy/haproxy.cfg` to look like this:
 
     frontend public
         bind *:80
@@ -240,4 +246,6 @@ If you feel the need to password-protect your OctoPrint installation for any rea
     userlist L1
         group G1
 
-        user yourusername insecure-password yourpassword groups G1
+        user <your username> insecure-password <your password> groups G1
+
+This will require you to first authenticate with username `your username` and password `your password` to access OctoPrint.
