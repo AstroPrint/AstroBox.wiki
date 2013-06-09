@@ -1,4 +1,4 @@
-OctoPrint now supports access control (only in the devel branch as of now).
+OctoPrint now supports access control.
 
 If access control is enabled, anonymous users (not logged in) will only see the read-only parts of the UI: printer state, available gcode files and stats (upload is disabled), temperature, webcam, gcode viewer, terminal output (sending commands is disabled) and available timelapse movies.
 
