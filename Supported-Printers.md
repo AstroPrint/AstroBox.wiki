@@ -20,6 +20,8 @@ Tested and works
   * tested by [plex3r](https://github.com/syvic), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 115200, make sure reset jumper is not still in place on electronics ;)
 * Printrbot LC
    * tested by [lthomas987](https://github.com/lthomas987), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 56700
+* Printrbot LCv2
+   * tested by [bstag](https://github.com/bstag), BeagleBone Black under Ubuntu, Marlin Firmware with baudrate of 250000
 * Bukobot
    * tested by [whosawhatsis](https://github.com/whosawhatsis), Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000
 * MakerGear Prusa
