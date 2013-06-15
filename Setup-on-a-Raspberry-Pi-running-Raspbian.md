@@ -271,4 +271,4 @@ that the access control feature gives you, you can also make HAProxy do the work
 
         user <your username> insecure-password <your password> groups G1
 
-This will require you to first authenticate with username `your username` and password `your password` to access OctoPrint.
+This will require you to first authenticate with username `your username` and password `your password` to access OctoPrint. [Details regarding the HAProxy-user-authenification](http://cbonte.github.io/haproxy-dconv/configuration-1.4.html#3.4).
