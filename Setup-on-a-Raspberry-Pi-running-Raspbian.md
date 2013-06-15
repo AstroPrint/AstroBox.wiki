@@ -37,6 +37,29 @@ You should then be able to start the OctoPrint server:
     pi@raspberrypi ~/OctoPrint $ ./run
      * Running on http://0.0.0.0:5000/
 
+----
+
+If you happen to encounter an error like the following:
+
+    2013-06-15 08:23:17,211 - octoprint.server - INFO - Listening on http://0.0.0.0:5000
+    2013-06-15 08:23:58,542 - octoprint - ERROR - Exception on / [GET]
+    Traceback (most recent call last):
+      File "/usr/local/lib/python2.7/dist-packages/flask/app.py", line 1817, in wsgi_app
+        response = self.full_dispatch_request()
+      [...]
+      File "/usr/local/lib/python2.7/dist-packages/flask_login.py", line 133, in _create_identifier
+        request.headers.get("User-Agent")), 'utf8', errors='replace')
+    TypeError: decoding Unicode is not supported
+
+when accessing your OctoPrint server from the browser, you are most likely running into a current compatibility mismatch between two Python modules OctoPrint is using (see also [this ticket](https://github.com/foosel/OctoPrint/issues/149)). There is a workaround though (already added to the current branches in the repository). Execute the following statements:
+
+    sudo pip uninstall flask werkzeug
+    sudo pip install flask==0.9 werkzeug==0.8.3
+
+And the versions of the modules without issues should get installed instead.
+
+----
+
 ### Updating
 
 In order to update your installation to the current status from the repository, perform the following steps:
