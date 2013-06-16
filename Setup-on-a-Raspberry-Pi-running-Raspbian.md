@@ -119,7 +119,7 @@ Open `~/.octoprint/config.yaml` (just create it if it doesn't exist yet) and add
       snapshot: http://127.0.0.1:8080/?action=snapshot
       ffmpeg: /usr/bin/avconv
 
-Restart the OctoPrint server and reload its frontend. You should now see a "Webcam" tab with content.
+Restart the OctoPrint server and reload its frontend. You should now see the stream from the webcam in the "Control" tab, and a "Timelapse" tab with options.
 
 Note: Midori will not allow you to see the webcam picture. Chromium works although it is a bit slow. If you want to view the stream on the PI install chrome. It is slow but might be useful for testing or aiming the camera. 
 
