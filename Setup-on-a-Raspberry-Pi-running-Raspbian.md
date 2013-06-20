@@ -302,4 +302,4 @@ You can now reach your RasPi running Octoprint within your network by pointing y
 
 Note you can use this too, when you want to ssh into your Raspi:
 
-   `<username>@<yourprinter>.local`.
+   `ssh <username>@<yourprinter>.local`.
