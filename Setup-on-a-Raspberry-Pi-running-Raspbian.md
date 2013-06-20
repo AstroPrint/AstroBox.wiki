@@ -279,6 +279,7 @@ Reach your printer by typing its name in adress bar of your browser
 When you want to reach your printer by typing its name (the hostname of the RasPi running Octoprint) instead of its IP into your browsers address bar, then you can use the [Raspberry Pi Avahi setup (See only section "The flexible way: set up avahi / zeroconf")](http://elinux.org/RPi_Advanced_Setup#Setting_up_for_remote_access_.2F_headless_operation). Note: Avahi is called zeroconf, rendezvous or bonjour, too. 
 
 Installation is simple, on your RasPi just type: 
+
    `sudo apt-get update && sudo apt-get install avahi-daemon` 
 
 For a network of Linux computers you are done here with the avahi-setup. Jump to the paragraph relating the  change of the hostname. When you want to avahi-enable _Windows_ computers too, then you have to install [ _bonjour_ ](http://support.apple.com/kb/DL999 ), allow traffic on the _5353 udp-port_ within your firewall and grant internet access to the _mDNSresponder.exe_ on these machines. Have a look [here (search for "Get Bonjour for Windows")](http://elinux.org/RPi_Advanced_Setup#Setting_up_for_remote_access_.2F_headless_operation) for a detailed description of the Windows setup.
