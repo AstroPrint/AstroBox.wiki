@@ -273,8 +273,8 @@ that the access control feature gives you, you can also make HAProxy do the work
 
 This will require you to first authenticate with username `your username` and password `your password` to access OctoPrint. [Details regarding the HAProxy-user-authenification](http://cbonte.github.io/haproxy-dconv/configuration-1.4.html#3.4).
 
-Reach your printer by typing its name in adress bar of your browser
--------------------------------------------------------------------
+Reach your printer by typing its name in address bar of your browser - Avahi/zerconf/bonjour-based
+--------------------------------------------------------------------------------------------------
 
 When you want to reach your printer by typing its name (the hostname of the RasPi running Octoprint) instead of its IP into your browsers address bar, then you can use the [Raspberry Pi Avahi setup (See only section "The flexible way: set up avahi / zeroconf")](http://elinux.org/RPi_Advanced_Setup#Setting_up_for_remote_access_.2F_headless_operation). Note: Avahi is called zeroconf, rendezvous or bonjour, too. 
 
