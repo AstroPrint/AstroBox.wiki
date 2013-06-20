@@ -51,6 +51,9 @@ Tested and works
    * didn't work for me if I selected the baudrate
 * Mendel90
    * tested by [Learn3DP](https://github.com/Learn3DP), Raspberry Pi under Raspian, Marlin Firmware on a Melzi board with baudrate set to AUTO (250000), through the chrome web browser on an iPad Mini
+* Makibox A6 (beta units - firmware 1.3.24t-VCP / 07.03.2013)
+   * running, but a firmware based problem with the "Motors off" button in Octoprint software. This button sends the g-code command 'M18' which is currently not supported by the Makiboxs firmware. Instead the firmware uses the g-code command 'M84' - which is used for the 'Motors off' button in software pronterface - for doing the 'Motors off' stuff. Workaround: Manually add a button (see description in section) and connect it with the g-code command 'M84'.
+   * tested by [hp-bioing](https://github.com/hp-bioing) and [justM4D](https://github.com/justM4D).
 
 Tested and definitely works not
 -------------------------------
