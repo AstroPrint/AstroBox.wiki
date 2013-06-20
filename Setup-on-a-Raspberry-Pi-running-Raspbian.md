@@ -290,7 +290,7 @@ Next step is to change the hostname of your RasPi into something more printer sp
 
 and do the same (here change the name behind the 127.0.1.1 into `<yourprinter>`) in the hosts-file via
 
-   `sudo nano /etc/hostname`
+   `sudo nano /etc/hosts`
 
 Now restart your RasPi via
 
