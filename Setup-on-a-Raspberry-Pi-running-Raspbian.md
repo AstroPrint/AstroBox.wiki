@@ -284,10 +284,17 @@ Installation is simple, on your RasPi just type:
 For a network of Linux computers you are done here with the avahi-setup. Jump to the paragraph relating the  change of the hostname. When you want to avahi-enable _Windows_ computers too, then you have to install [ _bonjour_ ](http://support.apple.com/kb/DL999 ), allow traffic on the _5353 udp-port_ within your firewall and grant internet access to the _mDNSresponder.exe_ on these machines. Have a look [here (search for "Get Bonjour for Windows")]( http://elinux.org/RPi_Advanced_Setup ) for a detailed description of the Windows setup.
 
 Next step is to change the hostname of your Raspberry Pi into something more printer specific (e.g. <yourprinter>) via editing the files etc/hostname and the etc/hosts on your RasPi. Change the default name into <yourprinter> in the hostname-file via
+
    `sudo nano /etc/hostname`
+
 and do the same (here change the name behind the 127.0.1.1 into <yourprinter>) in the hosts-file via
+
    `sudo nano /etc/hostname`
+
 Now restart your RasPi via
+
    `sudo reboot`
+
 and point your browser to
-   `<yourprinter>.local
+
+   `<yourprinter>.local`
