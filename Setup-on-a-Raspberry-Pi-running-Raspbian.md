@@ -293,8 +293,12 @@ and do the same (here change the name behind the 127.0.1.1 into `<yourprinter>`)
 
 Now restart your RasPi via
 
-   `sudo reboot`
+   `sudo reboot`.
 
-and point your browser to
+You can now reach your RasPi running Octoprint within your network by pointing your browser to
 
-   `<yourprinter>.local`
+   `<yourprinter>.local` .
+
+Note you can use this too, when you want to ssh into your Raspi:
+
+   `<username>@<yourprinter>.local`.
