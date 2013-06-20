@@ -24,3 +24,5 @@ When you enable access control for the first time (no users were yet configured 
 To do the latter, first login with above credentials, then open the Settings dialog and within that the "Users" tab. Click on "Create new user" and fill in the appearing creation dialog. Make sure to check both the "Active" and "Admin" options and click Confirm. 
 
 Now that you have a new user account, we'll need to delete the default "admin" account. However, in order to prevent any accidents from happening, it is not possible to delete the user that is currently logged in. Therefore close the Settings dialog, log out and log in as your new user. Reopen the "Users" tab in the Settings and delete the default "admin" user.
+
+If you forgot the login credentials, you can reset everything by removing the ~/.octoprint/users.yaml file. rm  ~/.octoprint/users.yaml and then reboot.
