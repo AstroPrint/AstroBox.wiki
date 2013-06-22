@@ -28,6 +28,7 @@ Tested and works
    * tested by [jasongullickson](https://github.com/jjg), Raspberry Pi under Occidentalis v0.2, Marlin Firmware, RAMPS 1.4, 115200 baud.
 * ORD Bot Hadron
    * tested by korpx, Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
+   * tested by [bwevans](https://github.com/bwevans), Raspberry Pi under [Occidentalis](http://learn.adafruit.com/adafruit-raspberry-pi-educational-linux-distro/occidentalis-v0-dot-2), [Brainwave 1.0](http://metrix.net/index.php?main_page=product_info&cPath=1&products_id=1) controller running Marlin firmware with baudrate of 115200
 * RAMPS electronics with Marlin firmware
    * Will work with Octoprint regardless of the specific printer model. 250k baud is troublesome for some users, so 115200 baud is recommended. Tested by [imitation](https://github.com/imitation)
 * Tantillus
@@ -54,8 +55,6 @@ Tested and works
 * Makibox A6 (beta units - firmware 1.3.24t-VCP / 07.03.2013)
    * running, but a firmware based problem with the "Motors off" button in Octoprint software. This button sends the g-code command 'M18' which is currently not supported by the Makiboxs firmware. Instead the firmware uses the g-code command 'M84' - which is used for the 'Motors off' button in software pronterface - for doing the 'Motors off' stuff. Workaround: Manually add a button (see description in section) and connect it with the g-code command 'M84'.
    * tested by [hp-bioing](https://github.com/hp-bioing) and [justM4D](https://github.com/justM4D).
-* Ordbot Hadron 
-   * tested by [bwevans](https://github.com/bwevans), Raspberry Pi under [Occidentalis](http://learn.adafruit.com/adafruit-raspberry-pi-educational-linux-distro/occidentalis-v0-dot-2), [Brainwave 1.0](http://metrix.net/index.php?main_page=product_info&cPath=1&products_id=1) controller running Marlin firmware with baudrate of 115200
-
+   
 Tested and definitely works not
 -------------------------------
