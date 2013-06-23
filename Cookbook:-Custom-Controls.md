@@ -1,6 +1,6 @@
 # Cookbook: Custom Controls
 
-This node's purpose is to collect useful custom controls you can add to OctoPrint's [configuration](https://github.com/foosel/OctoPrint/wiki/Configuration) to fulfill certain tasks. Feel free to contribute!
+This node's purpose is to collect useful custom controls you can add to OctoPrint's [configuration](https://github.com/foosel/OctoPrint/wiki/Configuration) in the `controls` section to fulfill certain tasks. Feel free to contribute!
 
 ## Fan control
 
