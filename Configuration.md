@@ -198,3 +198,37 @@ The following example config should explain the available options, most of which
 
       # The YAML user file to use. If left out defaults to users.yaml in the default configuration folder.
       userFile: /path/to/users.yaml
+
+    # [devel only] Use the following settings to add shell/gcode commands to be executed on certain
+    # events. For a list of available events see https://github.com/foosel/OctoPrint/wiki/Available-Events
+    events:
+      # settings for the event listener that executes system shell commands
+      systemCommandTrigger:
+        # whether to enable this event listener
+        enabled: True
+        
+        # list of event subscriptions and shell command to be executed
+        subscriptions:
+            # example event consumer that prints a message to the system log if the printer is disconnected
+            - event: Disconnected
+              command: "logger 'Printer got disconnected'"
+
+      # settings for the event listener that executes gcode commands
+      gcodeCommandTrigger:
+        # whether to enable this event listener
+        enabled: True
+
+        # list of event subscriptions and GCODE command to be executed
+        subscriptions:
+            # example event consumer that queries printer information from the firmware, prints a "Connected"
+            # message to the LCD and homes the print head upon established printer connection
+            - event: Connected
+              command: M115,M17 printer connected!,G28
+
+    # [devel only] Settings for the REST API
+    api:
+      # whether to enable the API
+      enabled: True
+
+      # current API key needed for accessing the API
+      apikey: ...
