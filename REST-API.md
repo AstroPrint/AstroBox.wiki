@@ -1,6 +1,8 @@
 # REST API
 
-**[devel only]** Work is being done on providing a REST API for remotely manipulating OctoPrint (e.g. from shell scripts, browser extensions, ...). Currently the API only offers to upload a GCODE file to OctoPrint and optionally directly printing it.
+**[devel only]** Work is being done on providing a REST API for remotely manipulating OctoPrint (e.g. from shell scripts, browser extensions, ...). Currently the API only offers to upload a GCODE file to OctoPrint and optionally directly printing it and querying the current printer state.
+
+**Important**: This is a work in progress, the endpoints might still change while being fleshed out.
 
 ## Basics
 
@@ -14,3 +16,8 @@ In order to be able to use the API, it needs to be enabled in the configuration 
   * Parameters:
     * `file` (obligatory): File contents + name to upload (base64 encoded as part of the multipart request)
     * `print` (optional): If supplied and set to true, the file will directly be printed after upload
+
+## Query printer state
+
+  * Endpoint: `http://<baseurl>/api/state`
+  * Method: `GET`
