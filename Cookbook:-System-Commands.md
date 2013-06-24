@@ -19,13 +19,7 @@ Then add this to the system commands section in `config.yaml`:
 
 ## Reboot the server (Linux)
 
-Adds a system command to the "System" dropdown that reboots the host OctoPrint is running on. If you have OctoPrint set to start automatically on boot up this is a quick way to restart the server e.g. in case of an update. Note: You'll first have to add a sudo rule for the system user OctoPrint is running under (for me that's the default user pi):
-
-    pi@raspberrypi ~ $ sudo -s
-    root@raspberrypi:/home/pi# cat > /etc/sudoers.d/octoprint-shutdown
-    pi ALL=NOPASSWD: /sbin/shutdown
-    ^D
-    root@raspberrypi:/home/pi# exit
+Adds a system command to the "System" dropdown that reboots the host OctoPrint is running on. If you have OctoPrint set to start automatically on boot up this is a quick way to restart the server e.g. in case of an update. Note: You'll first have to add a sudo rule for the system user OctoPrint is running under, see above.
 
 Then add this to the system commands section in `config.yaml`:
 
