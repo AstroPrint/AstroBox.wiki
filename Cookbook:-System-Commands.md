@@ -38,9 +38,9 @@ Then add this to the system commands section in `config.yaml`:
 
 ## Update OctoPrint (Linux, git)
 
-This adds an "Update" command to the "System" dropdown in OctoPrint for when you have OctoPrint installed from git, always run on the same branch and want to keep that up to date. You will have to restart the server after an update for the changes to take affect, so you'll most probably want to combine this with the reboot command above.
+This adds an "Update" command to the "System" dropdown in OctoPrint for when you have OctoPrint installed from git, always run on the same branch and want to keep that up to date. You will have to restart the server after an update for the changes to take affect, so you'll most probably want to combine this with the reboot command above. The snippet below assumes that your OctoPrint installation resides in ``~/OctoPrint``.
 
     - name: Update (git pull)
       action: update
-      command: git pull
+      command: cd ~/OctoPrint && git pull
       confirm: You are about to update Octoprint.
