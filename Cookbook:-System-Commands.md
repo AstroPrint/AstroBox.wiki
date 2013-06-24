@@ -7,9 +7,7 @@ This node's purpose is to collect useful system commands you can add to OctoPrin
 Adds a system command to the "System" dropdown that shuts down/powers off the host OctoPrint is running on. Note: You'll first have to add a sudo rule for the system user OctoPrint is running under (for me that's the default user pi):
 
     pi@raspberrypi ~ $ sudo -s
-    root@raspberrypi:/home/pi# cat > /etc/sudoers.d/octoprint-shutdown
-    pi ALL=NOPASSWD: /sbin/shutdown
-    ^D
+    root@raspberrypi:/home/pi# echo "pi ALL=NOPASSWD: /sbin/shutdown" > /etc/sudoers.d/octoprint-shutdown
     root@raspberrypi:/home/pi# exit
 
 Then add this to the system commands section in `config.yaml`:
