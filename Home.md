@@ -3,7 +3,7 @@ Welcome to the OctoPrint wiki!
 Configuring OctoPrint
 ---------------------
 
-* [Configuration](https://github.com/foosel/OctoPrint/wiki/Configuration)
+* [Configuration file](https://github.com/foosel/OctoPrint/wiki/Configuration)
 * [Configuring Access Control](https://github.com/foosel/OctoPrint/wiki/Configuring-Access-Control)
 * [Cookbook: Custom Controls](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Custom-Controls)
 * [Cookbook: System Commands](https://github.com/foosel/OctoPrint/wiki/Cookbook:-System-Commands)
