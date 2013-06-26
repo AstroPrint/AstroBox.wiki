@@ -20,7 +20,7 @@ There are two types of event handlers at the moment:
             enabled: True
             subscriptions:
                 - event: Connected
-                  command: M115,M17 printer connected!,G28
+                  command: M115,M117 printer connected!,G28
 
 ## Placeholders
 
