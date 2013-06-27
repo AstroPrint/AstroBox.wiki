@@ -26,3 +26,8 @@ Development
 
 * [Available Events](https://github.com/foosel/OctoPrint/wiki/Available-Events)
 * [REST API](https://github.com/foosel/OctoPrint/wiki/REST-API)
+
+Contributing
+------------
+
+* [How to file a bug report](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
