@@ -1,1 +1,20 @@
 This node's purpose is to collect useful [event hooks](https://github.com/foosel/OctoPrint/wiki/Available-Events) in the form of shell or gcode commands to execute that you can add to OctoPrint's [configuration](https://github.com/foosel/OctoPrint/wiki/Configuration) in the `events > systemCommandTrigger` or `events > gcodeCommandTrigger` sections to fulfill certain tasks. Feel free to contribute!
+
+## Automatically upload timelapses to YouTube
+
+Using [youtube-upload](https://code.google.com/p/youtube-upload/) and the `MovieDone` event hook it is possible to automatically upload finished timelapses to YouTube.
+
+You'll need to install `youtube-upload` first. Assuming you are on a Pi, this can accomplished via
+
+    sudo apt-get install python-gdata
+    wget http://youtube-upload.googlecode.com/files/youtube-upload-0.7.2.tgz   
+    tar xfz youtube-upload-0.7.2.tgz
+    cd youtube-upload-0.7.2.tgz
+    sudo python setup.py install
+
+After that, you'll need to add the following event subscription to `events > systemCommandTrigger` in your `config.yaml`
+
+    - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" --title="Timelapse: %(filename)s" --description="Timelapse of %(filename)s, printed and recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "%(data)s"'
+      event: MovieDone
+
+Substitute `<yourUser>` and `<yourPassword>` with your YouTube username and password respectively. If you are using Google's two factor authentication, you'll need to create an [application password](https://accounts.google.com/b/0/IssuedAuthSubTokens#accesscodes) to use here. If you want to make your movie unlisted, add `--unlisted` after the `keywords`, if you want to make it private, add `--private`.
