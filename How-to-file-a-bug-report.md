@@ -14,7 +14,9 @@ The problem still exists? Then please first **look through** the [existing ticke
 
 Your bug report should include **what you were doing** in the software when you encountered it, **what you were expecting** to happen and **what happened instead**.
 
-Please also include the **branch** you are on (if you don't know that, you can take a look at the output of `git branch`, there your current branch should be marked with a little `*`) and what **commit** you are on (you can find this out with `git ref-parse HEAD`).
+Please also include the **branch** you are on and what **commit** you are on. You can find out both by taking a look into the lower left corner of the OctoPrint UI:
+
+![Current git branch and commit info in OctoPrint's UI](http://i.imgur.com/HVzH1PN.png)
 
 In most cases it will also be necessary to take a look at a log of what happened on your end (if you are unsure if that might be relevant, please include a log nevertheless). The following section explains where you can find the two most important logs to please **always include** and an optional third one you may include right from the beginning to make things easier.
 
