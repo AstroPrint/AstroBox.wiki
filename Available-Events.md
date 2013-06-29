@@ -25,9 +25,9 @@ There are two types of event handlers at the moment:
 ## Placeholders
 
   * `%(data)s`: the data associated with the event (not all events have data, when they do, it's often a filename)
-  * `%(filename)s`: filename of the current print (not always the same as data filename)
-  * `%(progress)s`: the progress of the print in percent
-  * `%(currentZ)s`: the current Z position of the head, if known
+  * `%(filename)s`: filename of the current print (not always the same as data filename), "NO FILE" if not available
+  * `%(progress)s`: the progress of the print in percent, 0 if not available
+  * `%(currentZ)s`: the current Z position of the head if known, -1 if not available
   * `%(now)s`: the date and time of the event in ISO 8601
 
 ## Events
