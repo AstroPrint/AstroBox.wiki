@@ -18,6 +18,8 @@ Please also include the **branch** you are on and what **commit** you are on. Yo
 
 ![Current git branch and commit info in OctoPrint's UI](http://i.imgur.com/HVzH1PN.png)
 
+If you don't have access to the UI you can find out both via the command line as well. A `git branch` in your OctoPrint installation folder will mark the branch you are on with a little *. `git ref-parse HEAD` will tell you the current commit.
+
 In most cases it will also be necessary to take a look at a log of what happened on your end (if you are unsure if that might be relevant, please include a log nevertheless). The following section explains where you can find the two most important logs to please **always include** and an optional third one you may include right from the beginning to make things easier.
 
 ## Where can I find those log files you keep talking about?
