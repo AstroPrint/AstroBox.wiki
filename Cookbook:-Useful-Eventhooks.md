@@ -1,6 +1,6 @@
 This node's purpose is to collect useful [event hooks](https://github.com/foosel/OctoPrint/wiki/Available-Events) in the form of shell or gcode commands to execute that you can add to OctoPrint's [configuration](https://github.com/foosel/OctoPrint/wiki/Configuration) in the `events > systemCommandTrigger` or `events > gcodeCommandTrigger` sections to fulfill certain tasks. Feel free to contribute!
 
-# Automatically upload timelapses to YouTube
+## Automatically upload timelapses to YouTube
 
 Using [youtube-upload](https://code.google.com/p/youtube-upload/) and the `MovieDone` event hook it is possible to automatically upload finished timelapses to YouTube.
 
