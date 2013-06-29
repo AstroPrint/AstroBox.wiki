@@ -1,5 +1,3 @@
-# Available Events
-
 There are two types of event handlers at the moment:
   * `systemCommandTrigger`: invokes an external (shell) command without waiting for the result
   * `gcodeCommandTrigger`: sends some GCODE to the printer. Separate multiple commands with a comma
