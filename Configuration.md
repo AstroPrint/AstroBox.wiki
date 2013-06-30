@@ -10,6 +10,12 @@ The following example config should explain the available options, most of which
       # Use the following option to define the default baudrate, defaults to unset (= AUTO)
       baudrate: 115200
 
+      # [devel only] whether to automatically connect to the printer on server startup (if available)
+      autoconnect: false
+
+      # [devel only] whether to log whole communication to serial.log (warning: might decrease performance)
+      log: false
+
     # Use the following settings to configure the web server
     server:
       # Use this option to define the host to which to bind the server, defaults to "0.0.0.0" (= all interfaces)
@@ -51,10 +57,6 @@ The following example config should explain the available options, most of which
       # Specifies whether OctoPrint should send linenumber + checksum with every command. Needed for
       # successful communication with Repetier firmware
       alwaysSendChecksum: false
-
-      # Specifies whether OctoPrint should prefix M110 commands with the line number to which to reset
-      # reset the printer. Needed for successful communication with Repetier firmware
-      resetLineNumbersWithPrefixedN: false
 
       # Specifies whether support for SD printing and file management should be enabled
       sdSupport: true
@@ -199,7 +201,7 @@ The following example config should explain the available options, most of which
       # The YAML user file to use. If left out defaults to users.yaml in the default configuration folder.
       userFile: /path/to/users.yaml
 
-    # [devel only] Use the following settings to add shell/gcode commands to be executed on certain
+    # Use the following settings to add shell/gcode commands to be executed on certain
     # events. For a list of available events see https://github.com/foosel/OctoPrint/wiki/Available-Events
     events:
       # settings for the event listener that executes system shell commands
@@ -225,7 +227,7 @@ The following example config should explain the available options, most of which
             - event: Connected
               command: M115,M17 printer connected!,G28
 
-    # [devel only] Settings for the REST API
+    # Settings for the REST API
     api:
       # whether to enable the API
       enabled: True
