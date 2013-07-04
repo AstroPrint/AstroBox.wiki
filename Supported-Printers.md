@@ -43,6 +43,10 @@ Tested and works
    * tested by [orias](https://github.com/orias).
    * RAMBo, Marlin.
    * Raspberry Pi, Raspbian @ 115200
+* LulzBot TAZ
+   * tested by [adambyram](https://github.com/adambyram).
+   * RAMBo board running Marlin
+   * Raspberry Pi w/ Raspbian @ 115200 baud
 * [SmoothieBoard](http://smoothieware.org/smoothieboard) on [Aluminatus](http://trinitylabs.com/pages/aluminatus-overview)
    * tested by [arthurwolf](https://github.com/arthurwolf/)
    * Smoothieboard, Smoothie firmware
