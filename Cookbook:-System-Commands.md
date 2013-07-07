@@ -34,5 +34,5 @@ This adds an "Update" command to the "System" dropdown in OctoPrint for when you
 
     - name: Update (git pull)
       action: update
-      command: cd ~/OctoPrint && git pull
+      command: cd ~/OctoPrint && git pull && sudo pip install -r requirements.txt
       confirm: You are about to update Octoprint.
