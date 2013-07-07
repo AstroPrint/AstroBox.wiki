@@ -44,4 +44,4 @@ This adds an "Update Raspbian" command to the "System" dropdown in OctoPrint and
     - name: Update Raspbian
       action: update
       command: sudo apt-get -y update && sudo apt-get -y upgrade
-      confirm: You are about to update Raspbian
+      confirm: You are about to update Raspbian.
