@@ -36,3 +36,12 @@ This adds an "Update" command to the "System" dropdown in OctoPrint for when you
       action: update
       command: cd ~/OctoPrint && git pull && sudo pip install -r requirements.txt
       confirm: You are about to update Octoprint.
+
+## Update Raspbian (Linux)
+
+This adds an "Update Raspbian" command to the "System" dropdown in OctoPrint and want to keep your installation of Rasbian up to date. This command can take some time to complete, so you may get a "Server is offline" error while it is working. You will have to restart the server after an update for the changes to take affect, so you'll most probably want to combine this with the reboot command above. 
+
+    - name: Update Raspbian
+      action: update
+      command: sudo apt-get -y update && sudo apt-get -y upgrade
+      confirm: You are about to update Raspbian
