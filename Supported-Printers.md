@@ -8,6 +8,8 @@ Tested and works
 
 * Ultimaker
   * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200
+* Portabee (http://portabee3dprinter.com)
+  * tested by [heri16](https://github.com/heri16), OUYA game console with Android-ARM 3.1.10 kernel running Ubuntu 12.04 (http://linuxonandroid.org) , Marlin firmware with baudrate of 250000
 * Prusa Iteration 2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
 * Prusa I3
