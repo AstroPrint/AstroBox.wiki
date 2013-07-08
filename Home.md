@@ -31,3 +31,4 @@ Contributing
 ------------
 
 * [How to file a bug report](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
+* [Wanted: Help!](https://github.com/foosel/OctoPrint/wiki/Wanted-Help)
