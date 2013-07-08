@@ -28,7 +28,7 @@ The following example config should explain the available options, most of which
     webcam:
       # Use this option to enable display of a webcam stream in the UI, e.g. via MJPG-Streamer.
       # Webcam support will be disabled if not set
-      stream: http://<stream host>:<stream port>/?action=stream
+      stream: /webcam/?action=stream
 
       # Use this option to enable timelapse support via snapshot, e.g. via MJPG-Streamer.
       # Timelapse support will be disabled if not set
