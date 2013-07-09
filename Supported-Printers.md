@@ -13,7 +13,7 @@ Tested and works
      1. [Root OUYA Android in minutes](http://forum.xda-developers.com/showpost.php?p=41412675&postcount=8)
      2. [Pair Bluetooth Keyboard, or Install a Terminal On-screen Keyboard](http://d-h.st/iOK)
      3. [Download special Ubuntu-ARM 12.04 virtual-jail image (small), and extract ubuntu.img to /sdcard/ubuntu](http://sourceforge.net/projects/linuxonandroid/files/Ubuntu/12.04/small/)
-     4.[Install Complete-Linux-Installer APK, and click Launch Ubuntu button](http://linuxonandroid.org/downloads/) 
+     4. [Install Complete-Linux-Installer APK, and click Launch Ubuntu button](http://linuxonandroid.org/downloads/) 
      5. [Further Instructions for OctoPrint Installation, click here](http://pastebin.com/PH3Wzv7a)
 * Prusa Iteration 2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
