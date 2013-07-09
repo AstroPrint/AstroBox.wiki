@@ -10,10 +10,10 @@ Tested and works
   * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200
 * Portabee (http://portabee3dprinter.com)
   * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android OS (ARM 3.1.10 kernel) running Chrooted Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware on gen6-d controller with baudrate of 250000 (auto). 
-    1. [Root OUYA Android in minutes](http://forum.xda-developers.com/showpost.php?p=41412675&postcount=8)
-    2. [Pair Bluetooth Keyboard, or Install a Terminal On-screen Keyboard](http://d-h.st/iOK)
-    2. [Install Complete-Linux-Installer APK](http://linuxonandroid.org/downloads/)
-    3. [Download special Ubuntu-ARM 12.04 image, extract to /sdcard/ubuntu & Launch via above App](http://sourceforge.net/projects/linuxonandroid/files/Ubuntu/12.04/small/)
+     1. [Root OUYA Android in minutes](http://forum.xda-developers.com/showpost.php?p=41412675&postcount=8)
+     2. [Pair Bluetooth Keyboard, or Install a Terminal On-screen Keyboard](http://d-h.st/iOK)
+     3. [Install Complete-Linux-Installer APK](http://linuxonandroid.org/downloads/)
+     4. [Download special Ubuntu-ARM 12.04 image, extract to /sdcard/ubuntu & Launch via above App](http://sourceforge.net/projects/linuxonandroid/files/Ubuntu/12.04/small/)
     4. [Further Instructions for usbserial drivers, click here](http://pastebin.com/PH3Wzv7a)
 * Prusa Iteration 2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
