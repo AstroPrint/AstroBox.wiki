@@ -15,6 +15,7 @@ Tested and works
      3. [Download special Ubuntu-ARM 12.04 virtual-jail image (small), and extract ubuntu.img to /sdcard/ubuntu](http://sourceforge.net/projects/linuxonandroid/files/Ubuntu/12.04/small/)
      4. [Install Complete-Linux-Installer APK, and click Launch Ubuntu button](http://linuxonandroid.org/downloads/) 
      5. [Further Instructions for OctoPrint Installation, click here](http://pastebin.com/PH3Wzv7a)
+     6. Enjoy great OUYA games, and 3D-print in the background at the same time!
 * Prusa Iteration 2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
 * Prusa I3
