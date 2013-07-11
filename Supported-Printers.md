@@ -16,6 +16,8 @@ Tested and works
      4. [Install Complete-Linux-Installer APK, and click Launch Ubuntu button](http://linuxonandroid.org/downloads/) 
      5. [Further Instructions for OctoPrint Installation, click here](http://pastebin.com/PH3Wzv7a)
      6. Enjoy great OUYA games, and 3D-print in the background at the same time!
+  * suggested by [heri16](https://github.com/heri16) for other Android Devices
+    * Use [BotBrew Python](http://www.hackcommunity.com/Thread-Run-Python-On-Your-Android) or [Scriptset](http://forum.xda-developers.com/showthread.php?t=1444792)
 * Prusa Iteration 2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
 * Prusa I3
