@@ -9,17 +9,23 @@ Configuring OctoPrint
 * [Cookbook: System Commands](https://github.com/foosel/OctoPrint/wiki/Cookbook:-System-Commands)
 * [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks)
 
-Compatibility
--------------
-
-* [Supported Printers](https://github.com/foosel/OctoPrint/wiki/Supported-Printers)
-* [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work)
-
 Assorted Guides
 ---------------
 
 * [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
 * [Setup on a BeagleBone Black running Ångström](https://github.com/foosel/OctoPrint/wiki/Setup-on-BeagleBone-Black-running-%C3%85ngstr%C3%B6m) **[WIP]**
+
+Addons
+------
+
+* [OctoPi](http://github.com/guysoft/OctoPi) by [Guy Sheffer](http://github.com/guysoft): A Raspbian-based Linux distribution for the Raspberry Pi that already includes OctoPrint and mjpg-streamer
+* [OctoScript](https://github.com/algspd/OctoScript) by ["algspd"](https://github.com/algspd): A commandline client for various functions of OctoPrint ready to be used in a print farm setup to concurrently remote control multiple printers/OctoPrint instances
+
+Compatibility
+-------------
+
+* [Supported Printers](https://github.com/foosel/OctoPrint/wiki/Supported-Printers)
+* [Webcams known to work](https://github.com/foosel/OctoPrint/wiki/Webcams-known-to-work)
 
 Development
 -----------
