@@ -4,9 +4,9 @@ Before you do so for the first time though please take a moment to read the foll
 
 ## What should I do before submitting a ticket?
 
-Please make sure to **test out the current version** of OctoPrint to see whether the problem you are encountering still exists. To do this please update your installation of OctoPrint via `git pull`.
+Please make sure to **test out the current version** of OctoPrint to see whether the problem you are encountering still exists. To do this please update your installation of OctoPrint via `git pull && pip install -r requirements.txt`.
 
-If you are feeling up to it you might also want to try the current development version of OctoPrint (if you aren't already). To do this please first switch your current branch: `git checkout devel` and then perform an update: `git pull`.
+If you are feeling up to it you might also want to try the current development version of OctoPrint (if you aren't already). To do this please first switch your current branch: `git checkout devel` and then perform an update: `git pull && pip install -r requirements.txt`.
 
 The problem still exists? Then please first **look through** the [existing tickets](https://github.com/foosel/OctoPrint/issues?state=open) (use the [search](https://github.com/foosel/OctoPrint/search?q=&ref=cmdform&type=Issues)) if there already exists a report of the issue you are encountering -- sorting through duplicates of the same issue sometimes causes more work than fixing it.
 
