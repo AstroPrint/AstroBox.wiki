@@ -69,6 +69,8 @@ Tested and works
 * Makibox A6 (beta units - firmware 1.3.24t-VCP / 07.03.2013)
    * running, but a firmware based problem with the "Motors off" button in Octoprint software. This button sends the g-code command 'M18' which is currently not supported by the Makiboxs firmware. Instead the firmware uses the g-code command 'M84' - which is used for the 'Motors off' button in software pronterface - for doing the 'Motors off' stuff. Workaround: Manually add a button (see description in section) and connect it with the g-code command 'M84'.
    * tested by [hp-bioing](https://github.com/hp-bioing) and [justM4D](https://github.com/justM4D).
+* [PolyPrinter](http://www.polyprinter.com/) 
+   * Raspberry Pi under Raspian, Marlin Firmware with baudrate of 250000 (auto). Webcam is working after a bit of work. (Tested at [Dallas Makerspace](dallasmakerspace.org) by wpetefish and digitalw00t)
    
 Tested and definitely works not
 -------------------------------
