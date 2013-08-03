@@ -44,6 +44,17 @@ It might be that you'll have to adjust `/usr/bin/easy_install`. If it starts wit
     pip install -r requirements-bbb.txt
     exit
 
+Note: If "pip install -r requrements-bbb.txt" gives an error regarding SSL, e.g. 
+```
+Could not fetch URL https://pypi.python.org/simple/flask/: There was a problem confirming the ssl certificate:
+<urlopen error [Errno 1] _ssl.c:504: error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate
+verify failed>)
+```
+It's because your bbb thinks it's 2000. Running ntpdate is a temp fix for this. It will reset again when the BB restarts.  
+```   
+ntpdate -b -s -u pool.ntp.org
+```
+
 You may need to add the pi user to the dialout group and tty so that the user can access the serial ports:
 
     su
