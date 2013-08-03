@@ -50,7 +50,7 @@ Could not fetch URL https://pypi.python.org/simple/flask/: There was a problem c
 <urlopen error [Errno 1] _ssl.c:504: error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate
 verify failed>)
 ```
-It's because your bbb thinks it's 2000. Running ntpdate is a temp fix for this. It will reset again when the BB restarts.  
+It's because your bbb thinks it's 2000. Running ntpdate is a temporary fix for this. It will reset again when the BB restarts.  
 ```   
 ntpdate -b -s -u pool.ntp.org
 ```
