@@ -17,13 +17,14 @@ Lets first take a look at the GPIO-Pins:
 ![RPi GPIO](http://elinux.org/images/2/2a/GPIOs.png)
 
 For this project we will need the 8 top pins.
-* remove the jumper
+
+Remove the jumper, the two pins are connected as follows:
 * connect JD-VDD to 5V 
 * connect VDD to  3.3V (these two power the relais)
 
+The 6-pin-header is to be connected as follows:
 * connect GND to Ground (surprise ;D)
 * connect VCC to the other 5V pin
-
 * connect IN1-IN4 to the remaining pins
 
 ### To the printer:
