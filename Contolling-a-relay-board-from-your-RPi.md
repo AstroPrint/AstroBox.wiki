@@ -9,4 +9,4 @@ Nearly all printers come with no power switch included. In any case getting up f
 
 
 
-## Configuring OctoPrint
+## Configuring OctoPrint:
