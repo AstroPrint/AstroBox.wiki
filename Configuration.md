@@ -202,8 +202,7 @@ The following example config should explain the available options, most of which
       userFile: /path/to/users.yaml
 
     # Use the following settings to add shell/gcode commands to be executed on certain
-    # events. For a list of available events see https://github.com/foosel/OctoPrint/wiki/Available-Events
-    events:
+    # events. For a list of available events see https://github.com/foosel/OctoPrint/wiki/Available-Events :
       # settings for the event listener that executes system shell commands
       systemCommandTrigger:
         # whether to enable this event listener
