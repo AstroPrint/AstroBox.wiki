@@ -16,7 +16,6 @@ Lets first take a look at the GPIO-Pins:
 
 ![RPi GPIO](http://elinux.org/images/2/2a/GPIOs.png)
 
-
 For this project we will need the 8 top pins.
 * connect JD-VDD to 5 V 
 * connect VDD to  3,3 V (these two power the relais)
@@ -33,7 +32,7 @@ For this project we will need the 8 top pins.
 
 [This RPi-Wiki side](http://elinux.org/Rpi_Low-level_peripherals) describes all about using the GPIO. From my experience it is the easiest to install WiringPi ([instructions are here](https://projects.drogon.net/raspberry-pi/wiringpi/download-and-install/) and use its commands.
 
-In our case we only need gpio -g mode xx out/in 
+In our case we only need gpio -g mode xx out/in. For example:
 
     system:
      actions:
