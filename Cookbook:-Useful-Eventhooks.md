@@ -18,3 +18,16 @@ After that, you'll need to add the following event subscription to `events > sys
       event: MovieDone
 
 Substitute `<yourUser>` and `<yourPassword>` with your YouTube username and password respectively. If you are using Google's two factor authentication, you'll need to create an [application password](https://accounts.google.com/b/0/IssuedAuthSubTokens#accesscodes) to use here. If you want to make your movie unlisted, add `--unlisted` after the `keywords`, if you want to make it private, add `--private`.
+
+## Push notifications for Android / iOS via Pushover
+
+[Pushover](https://pushover.net) is an application that lets you push notifications to your Android or iOS device via a simple REST endpoint. 
+
+You'll need to register for an account and install the app. Then register a new 'application' at https://pushover.net/apps/build (name it 'Octoprint' or something you remember).
+
+The event hook will just do a simple CURL request:
+
+    - command:  curl -s -F "token=API_TOKEN" -F "user=USER_TOKEN" -F "message=Completed %(filename)s" -F "title=OctoPrint" https://api.pushover.net/1/messages.json
+      event: PrintDone
+
+The printer will send a notification to all phones logged in to your account. If you've got a Pebble smartwatch, you can enable the app to relay the notification there too.
