@@ -35,7 +35,7 @@ Cut **one** of the two wires coming from your printers power supply. Bare the re
 
 [This RPi-Wiki side](http://elinux.org/Rpi_Low-level_peripherals) describes all about using the GPIO. From my experience it is the easiest to install WiringPi ([instructions are here](https://projects.drogon.net/raspberry-pi/wiringpi/download-and-install/)) and use its commands.
 
-In our case we only need "gpio -g mode xx out/in". For example:
+In our case we only need "gpio -g mode xx out/in". For example (in your config.yaml):
 
     system:
      actions:
