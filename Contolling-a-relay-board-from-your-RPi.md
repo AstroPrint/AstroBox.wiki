@@ -32,7 +32,7 @@ For this project we will need the 8 top pins.
 
 [This RPi-Wiki side](http://elinux.org/Rpi_Low-level_peripherals) describes all about using the GPIO. From my experience it is the easiest to install WiringPi ([instructions are here](https://projects.drogon.net/raspberry-pi/wiringpi/download-and-install/) and use its commands.
 
-In our case we only need > gpio -g mode xx out/in> . For example:
+In our case we only need "gpio -g mode xx out/in". For example:
 
     system:
      actions:
