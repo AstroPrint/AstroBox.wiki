@@ -28,7 +28,7 @@ For this project we will need the 8 top pins.
 
 ### To the printer:
 
-Cut **one ** of the two wires coming from your printers power supply. Bare the resulting ends a little, twist, solder and srew into the designated relay (look this up if it's not obvious).
+Cut **one** of the two wires coming from your printers power supply. Bare the resulting ends a little, twist, solder and srew into the designated relay (look this up if it's not obvious).
 
 ## Configuring OctoPrint:
 
