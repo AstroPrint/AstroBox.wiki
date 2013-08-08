@@ -18,8 +18,8 @@ Lets first take a look at the GPIO-Pins:
 
 For this project we will need the 8 top pins.
 
-Remove the jumper, the two pins are connected as follows:
-* connect JD-VDD to 5V 
+Remove the jumper from the relay board, the two pins are connected as follows:
+* connect JD-VDD to one of the 5V pins on the Pi 
 * connect VDD to  3.3V (these two power the relais)
 
 The 6-pin-header is to be connected as follows:
