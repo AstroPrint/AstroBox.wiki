@@ -8,7 +8,7 @@ Nearly all printers come with no power switch included. In any case getting up f
 The rest of this tutorial assumes that you bought the one from Amazon, as this is the one I have...
 
 ## Wiring:
-**Always double-check your wiring.**
+**Always double-check your wiring. Never do wiring with the machine plugged in.**
 
 ### To the RPI:
 
@@ -17,16 +17,18 @@ Lets first take a look at the GPIO-Pins:
 ![RPi GPIO](http://elinux.org/images/2/2a/GPIOs.png)
 
 For this project we will need the 8 top pins.
-* connect JD-VDD to 5 V 
-* connect VDD to  3,3 V (these two power the relais)
+* remove the jumper
+* connect JD-VDD to 5V 
+* connect VDD to  3.3V (these two power the relais)
 
 * connect GND to Ground (surprise ;D)
+* connect VCC to the other 5V pin
 
 * connect IN1-IN4 to the remaining pins
 
 ### To the printer:
 
-
+Cut **one ** of the two wires coming from your printers power supply. Bare the resulting ends a little, twist, solder and srew into the designated relay (look this up if it's not obvious).
 
 ## Configuring OctoPrint:
 
