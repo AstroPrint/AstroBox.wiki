@@ -6,9 +6,6 @@ If Access Control is disabled, everything is directly accessible.
 
 OctoPrint now ships with Access Control set to enabled.
 
-Configuring Access Control
---------------------------
-
 Upon first start a configuration wizard is provided which allows configuration of the first administrator account or alternatively disabling Access Control (which is **NOT** recommended for systems that are directly accessible via the Internet!).
 
 In case Access Control was disabled in the configuration wizard, it is possibly to re-run it by editing `config.yaml` and setting `firstRun` in the `server` section and `enabled` in the `accessControl` section to `true`:
