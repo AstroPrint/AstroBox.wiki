@@ -24,6 +24,9 @@ The following example config should explain the available options, most of which
       # Use this option to define the port to which to bind the server, defaults to 5000
       port: 5000
 
+      # will be automatically set to false once the first-run-wizard has been completed
+      firstRun: true
+
     # Use the following settings to configure webcam support
     webcam:
       # Use this option to enable display of a webcam stream in the UI, e.g. via MJPG-Streamer.
@@ -190,7 +193,7 @@ The following example config should explain the available options, most of which
 
     # Use the following settings to enable access control
     accessControl:
-      # whether to enable access control or not. Defaults to false
+      # whether to enable access control or not. Defaults to true
       enabled: true
 
       # The user manager implementation to use for accessing user information. Currently only a filebased
