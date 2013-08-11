@@ -63,6 +63,10 @@ Tested and works
    * tested by [arthurwolf](https://github.com/arthurwolf/)
    * Smoothieboard, Smoothie firmware
    * EEEPC, Lubuntu @ Doesn't matter, USB/ACM, USB is the limit
+* PrismX
+   * tested by [tenaciousRas](https://github.com/tenaciousRas)
+   * RAMPS 1.4, Marlin/Atlantic (Terawatt fork of Marlin)
+   * Raspberry Pi, Raspbian @ 115200
 * Solidoodle 2
    * tested by [pesce](https://github.com/pesce) Raspberry Pi under Raspbian, Marlin firmware with baudrate of auto
    * didn't work for me if I selected the baudrate
