@@ -1,5 +1,8 @@
 Welcome to the OctoPrint wiki!
 
+[Frequently Asked Questions](https://github.com/foosel/OctoPrint/wiki/FAQ)
+--------------------------------------------------------------------------
+
 Configuring OctoPrint
 ---------------------
 
