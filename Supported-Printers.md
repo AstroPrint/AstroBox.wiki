@@ -72,8 +72,9 @@ Tested and works
    * didn't work for me if I selected the baudrate
 * Mendel90
    * tested by [Learn3DP](https://github.com/Learn3DP), Raspberry Pi under Raspian, Marlin Firmware on a Melzi board with baudrate set to AUTO (250000), through the chrome web browser on an iPad Mini
-* Makibox A6 (beta units - firmware 1.3.24t-VCP / 07.03.2013)
-   * running, but a firmware based problem with the "Motors off" button in Octoprint software. This button sends the g-code command 'M18' which is currently not supported by the Makiboxs firmware. Instead the firmware uses the g-code command 'M84' - which is used for the 'Motors off' button in software pronterface - for doing the 'Motors off' stuff. Workaround: Manually add a button (see description in section) and connect it with the g-code command 'M84'.
+* [Makibox A6](http://makibox.com/)
+   * running, 
+   * problem relating "Motors off" button in OctoPrint when using firmware versions below version 2013-06-21: This button sends the g-code command 'M18' which is not supported by the old versions of the Makiboxs firmware. Instead the firmware uses the g-code command 'M84' - which is used for the 'Motors off' button in software pronterface - for doing the 'Motors off' stuff. Workaround: Update your MakiBox-[firmware](https://bitbucket.org/makible/makibox-firmware) or manually add an additional "Motors off" button (see description in section) and connect it with the g-code command 'M84'.  
    * tested by [hp-bioing](https://github.com/hp-bioing) and [justM4D](https://github.com/justM4D).
 * [PolyPrinter](http://www.polyprinter.com/) 
    * Raspberry Pi under Raspian, Marlin Firmware (custom) with baudrate of 250000 (auto). Webcam is working after a bit of work. (Tested at [Dallas Makerspace](dallasmakerspace.org) by wpetefish and digitalw00t)
