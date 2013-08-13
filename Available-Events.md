@@ -20,6 +20,8 @@ There are two types of event handlers at the moment:
                 - event: Connected
                   command: M115,M117 printer connected!,G28
 
+See furthermore [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrint/wiki/Cookbook:-Useful-Eventhooks)
+
 ## Placeholders
 
   * `%(data)s`: the data associated with the event (not all events have data, when they do, it's often a filename)
