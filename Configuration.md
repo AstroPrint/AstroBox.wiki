@@ -10,7 +10,7 @@ The following example config should explain the available options, most of which
       # Use the following option to define the default baudrate, defaults to unset (= AUTO)
       baudrate: 115200
 
-      # [devel only] whether to automatically connect to the printer on server startup (if available)
+      # Whether to automatically connect to the printer on server startup (if available)
       autoconnect: false
 
       # [devel only] whether to log whole communication to serial.log (warning: might decrease performance)
