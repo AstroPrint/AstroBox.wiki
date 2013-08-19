@@ -26,3 +26,12 @@ Adds two controls, one parametric control for enabling the fan which also allows
       command: M114
       regex: "X:([0-9.-]+)Y:([0-9.-]+)Z:([0-9.-]+)E:([0-9.-]+)"
       template: "Position: X={0}, Y={1}, Z={2}, E={3}"
+
+More details (fetched out of the Configuration [Configuration-Page])(https://github.com/foosel/OctoPrint/wiki/Configuration) of this Wiki.
+`
+# - feedback_command: Like command, but you can defined a regular expression that will be checked against
+#   messages sent by the printer and allow displaying the extracted groups in the UI, e.g. "M114" ->
+#   "ok C: X:10.00 Y:3.20 Z:5.20 E:1.24" -> "Current position is (10.00, 3.20, 5.20), E = 1.24". Uses Python's
+#   "str.format" method to merge the matched sub groups from the given regex ("(...)") into the 
+#   template format string
+`
