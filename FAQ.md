@@ -15,3 +15,9 @@ First of all: **Don't even think about doing that without enabling Access Contro
 Now with that being out of the way, you'll need to create a port forwarding on your router to the system (i.e. your Raspberry Pi) and the port you are running OctoPrint on. With a vanilla OctoPrint install that means you'll need to forward to port 5000. If you [configured HAProxy](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) to make OctoPrint accessible on port 80, you'll need to forward to port 80.
 
 You'll also want to make sure you'll be able to reach your router/home network without having to know your current IP address. For this you'll want to use a Dynamic DNS service like http://www.noip.com/ or http://www.dnsdynamic.org. Those are services that will give you a named address like "yourName.no-ip.org". You'll need to get your router to update the address every time your IP changes (look for a "Dynamic DNS" setting in the router settings). If your router can't do it, you can also install ``ddclient`` on your RPi (see [here](http://www.ronnutter.com/raspberry-pi-ddns-client/)).
+
+### Does OctoPrint support Makerbot printers?
+
+No, not out of the box. Makerbot talks s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer for working on an implementation, and thanks to the closed source firmware also do not have any means to otherwise determine how to talk to those printers.
+
+My suggestion is, if you want to use OctoPrint with a Makerbot printer you either try to figure out how to put some open firmware like Marlin on it, switch to an opensource printer (I can highly recommend the Ultimaker) or -- if you are able to and have the time -- contribute a working alternative communication layer (I'd be happy to lend a helping hand in this).
