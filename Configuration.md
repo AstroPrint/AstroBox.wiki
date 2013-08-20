@@ -2,7 +2,10 @@ If not specified via the commandline, the configfile `config.yaml` for OctoPrint
 
 The following example config should explain the available options, most of which can also be configured via the settings dialog within OctoPrint:
 
-    # Use the following settings to configure the serial connection to the printer 
+### Serial
+
+Use the following settings to configure the serial connection to the printer 
+
     serial:
       # Use the following option to define the default serial port, defaults to unset (= AUTO)
       port: /dev/ttyACM0
@@ -16,7 +19,10 @@ The following example config should explain the available options, most of which
       # [devel only] whether to log whole communication to serial.log (warning: might decrease performance)
       log: false
 
-    # Use the following settings to configure the web server
+### Server
+
+Use the following settings to configure the server
+
     server:
       # Use this option to define the host to which to bind the server, defaults to "0.0.0.0" (= all interfaces)
       host: 0.0.0.0
@@ -27,7 +33,10 @@ The following example config should explain the available options, most of which
       # will be automatically set to false once the first-run-wizard has been completed
       firstRun: true
 
-    # Use the following settings to configure webcam support
+### Webcam
+
+Use the following settings to configure webcam support
+
     webcam:
       # Use this option to enable display of a webcam stream in the UI, e.g. via MJPG-Streamer.
       # Webcam support will be disabled if not set
@@ -47,7 +56,10 @@ The following example config should explain the available options, most of which
       # Whether to include a "created with OctoPrint" watermark in the generated timelapse movies
       watermark: true
 
-    # Use the following settings to enable or disable OctoPrint features
+### Feature
+
+Use the following settings to enable or disable OctoPrint features
+
     feature:
       # Whether to enable the gcode viewer in the UI or not
       gCodeVisualizer: true
@@ -64,7 +76,10 @@ The following example config should explain the available options, most of which
       # Specifies whether support for SD printing and file management should be enabled
       sdSupport: true
 
-    # Use the following settings to set custom paths for folders used by OctoPrint
+### Folder
+
+Use the following settings to set custom paths for folders used by OctoPrint
+
     folder:
       # Absolute path where to store gcode uploads. Defaults to the uploads folder in the OctoPrint settings folder
       uploads: /path/to/upload/folder
@@ -84,7 +99,10 @@ The following example config should explain the available options, most of which
       # it otherwise
       virtualSd: /path/to/virtualSd/folder
 
-    # Use the following settings to configure temperature profiles which will be displayed in the temperature tab.
+### Temperature
+
+Use the following settings to configure temperature profiles which will be displayed in the temperature tab.
+
     temperature:
       profiles:
       - name: ABS
@@ -94,7 +112,10 @@ The following example config should explain the available options, most of which
         extruder: 180
         bed: 60
 
-    # Use the following settings to configure printer parameters
+### Printer parameters
+
+Use the following settings to configure printer parameters
+
     printerParameters:
       # Use this to define the movement speed on X, Y, Z and E to use for the controls on the controls tab
       movementSpeed:
@@ -103,7 +124,10 @@ The following example config should explain the available options, most of which
         z: 200
         e: 300
 
-    # Use the following settings to tweak OctoPrint's appearance a bit to better distinguish multiple instances/printers
+### Appearance
+
+Use the following settings to tweak OctoPrint's appearance a bit to better distinguish multiple instances/printers appearance:
+
     appearance:
       # Use this to give your printer a name. It will be displayed in the title bar (as "<Name> [OctoPrint]") and in the
       # navigation bar (as "OctoPrint: <Name>")
@@ -112,26 +136,24 @@ The following example config should explain the available options, most of which
       # Use this to color the navigation bar. Supported colors are red, orange, yellow, green, blue, violet and default.
       color: blue
 
-    # Use the following settings to add custom controls to the "Controls" tab within OctoPrint
-    #
-    # Controls consist at least of a name, a type and type-specific further attributes. Currently recognized types are
-    # - section: Creates a visual section in the UI, you can use this to separate functional blocks
-    # - command: Creates a button that sends a defined GCODE command to the printer when clicked
-    # - commands: Creates a button that sends multiple defined GCODE commands to the printer when clicked
-    # - parametric_command: Creates a button that sends a parameterized GCODE command to the printer, parameters
-    #   needed for the command are added to the UI as input fields, are named and can such be referenced 
-    #   from the command, using Python's 
-    # - parametric_commands: Like parametric_command, but supports multiple commands
-    # - feedback_command: Like command, but you can defined a regular expression that will be checked against
-    #   messages sent by the printer and allow displaying the extracted groups in the UI, e.g. "M114" ->
-    #   "ok C: X:10.00 Y:3.20 Z:5.20 E:1.24" -> "Current position is (10.00, 3.20, 5.20), E = 1.24". Uses Python's
-    #   "str.format" method to merge the matched sub groups from the given regex ("(...)") into the 
-    #   template format string
-    #
-    # The following example defines a control for enabling the cooling fan with a variable speed defined by the user
-    # (default 255) and a control for disabling the fan, all within a section named "Fan", two example controls with
-    # multiple commands in a section "Example for multiple commands" and a command with printer feedback
-    # evaluation for the result of the M114 "Get Position" gcode inside a section named "Reporting".
+### Controls
+
+Use the following settings to add custom controls to the "Controls" tab within OctoPrint
+
+Controls consist at least of a name, a type and type-specific further attributes. Currently recognized types are
+- `section`: Creates a visual section in the UI, you can use this to separate functional blocks
+- `command`: Creates a button that sends a defined GCODE command to the printer when clicked
+- `commands`: Creates a button that sends multiple defined GCODE commands to the printer when clicked
+- `parametric_command`: Creates a button that sends a parameterized GCODE command to the printer, parameters needed for the command are added to the UI as input fields, are named and can such be referenced from the command, using Python's [string formatting](http://docs.python.org/2/library/stdtypes.html#string-formatting)
+- `parametric_commands`: Like `parametric_command`, but supports multiple commands
+- `feedback_command`: Like command, but you can defined a regular expression that will be checked against messages sent by the printer and allow displaying the extracted groups in the UI, e.g. `M114` -> `ok C: X:10.00 Y:3.20 Z:5.20 E:1.24` -> `Current position is (10.00, 3.20, 5.20), E = 1.24`. Uses Python's [str.format](http://docs.python.org/2/library/string.html#format-string-syntax) method to merge the matched sub groups from the given regex (`(...)`) into the template format string.
+
+The following example defines a control for enabling the cooling fan with a variable speed defined 
+by the user (default 255) and a control for disabling the fan, all within a section named "Fan", 
+two example controls with multiple commands in a section "Example for multiple commands" and a
+command with printer feedback evaluation for the result of the `M114` "Get Position" gcode inside 
+a section named "Reporting".
+
     controls:
       - name: Fan
         type: section
@@ -177,13 +199,14 @@ The following example config should explain the available options, most of which
           regex: "X:([0-9.]+) Y:([0-9.]+) Z:([0-9.]+) E:([0-9.]+)"
           template: "Position: X={0}, Y={1}, Z={2}, E={3}"
 
-    # Use the following settings to add custom system commands to the "System" dropdown within OctoPrint's top bar
-    #
-    # Commands consist of a name, an action identifier, the commandline to execute and an optional confirmation message
-    # to display before actually executing the command (should be set to False if a confirmation dialog is not desired).
-    #
-    # The following example defines a command for shutting down the system under Linux. It assumes that the user under
-    # which OctoPrint is running is allowed to do this without password entry.
+### System
+
+Use the following settings to add custom system commands to the "System" dropdown within OctoPrint's top bar 
+
+Commands consist of a name, an action identifier, the commandline to execute and an optional confirmation message to display before actually executing the command (should be set to False if a confirmation dialog is not desired).
+
+The following example defines a command for shutting down the system under Linux. It assumes that the user under which OctoPrint is running is allowed to do this without password entry.
+
     system:
       actions:
       - name: Shutdown
@@ -191,7 +214,10 @@ The following example config should explain the available options, most of which
         command: sudo shutdown -h now
         confirm: You are about to shutdown the system.
 
-    # Use the following settings to enable access control
+### Access Control
+
+Use the following settings to enable access control.
+
     accessControl:
       # whether to enable access control or not. Defaults to true
       enabled: true
@@ -204,8 +230,11 @@ The following example config should explain the available options, most of which
       # The YAML user file to use. If left out defaults to users.yaml in the default configuration folder.
       userFile: /path/to/users.yaml
 
-    # Use the following settings to add shell/gcode commands to be executed on certain
-    # events. For a list of available events see https://github.com/foosel/OctoPrint/wiki/Available-Events :
+### Events
+
+Use the following settings to add shell/gcode commands to be executed on certain events. For a list of available events see [here](https://github.com/foosel/OctoPrint/wiki/Available-Events)
+
+    events:
       # settings for the event listener that executes system shell commands
       systemCommandTrigger:
         # whether to enable this event listener
@@ -229,7 +258,10 @@ The following example config should explain the available options, most of which
             - event: Connected
               command: M115,M17 printer connected!,G28
 
-    # Settings for the REST API
+### API
+
+Settings for the REST API
+
     api:
       # whether to enable the API
       enabled: True
