@@ -80,7 +80,7 @@ These controls allow you to quickly move between the three points used during de
 ```
 If you want to use these to also jog up and down to a specific location you can remove the G28 command. 
 
-## Reading and Storing Repetier EEPROM values. 
+## Updating Repetier EEPROM values. 
 
 There are three parametric commands here. The first is for updating the XYZ max length. The second will change any value as long as you know the type, location and desired value. Finally, the last set can be used to update PID values. 
 ```
