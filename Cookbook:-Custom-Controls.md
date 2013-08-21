@@ -33,4 +33,51 @@ feedback_command: Like command, but you can defined a regular expression that wi
 "ok C: X:10.00 Y:3.20 Z:5.20 E:1.24" -> "Current position is (10.00, 3.20, 5.20), E = 1.24". Uses Python's "str.format" method to merge the matched sub groups from the given regex ("(...)") into the template format string.
 [...]"
 
+## Calibration controls for delta printers.
+
+These controls allow you to quickly move between the three points used during delta calibration. Simply move to the desired point, jog the nozzle down (either with an LCD controller or octoprint), adjust your end stops, rinse and repeat. 
+
+```
+- children:
+  - commands:
+    - G28
+    - G0 Z%(height)s F1500
+    input:
+    - default: 5
+      name: Height
+      parameter: height
+    name: Move Z
+    type: parametric_commands
+  - commands:
+    - G28
+    - G0 X0 Y90 Z%(height)s F1500
+    input:
+    - default: 5
+      name: G0 X0 Y90 Z
+      parameter: height
+    name: Zero Z axis
+    type: parametric_commands
+  - commands:
+    - G28
+    - G0 X77.94 Y-45 Z%(height)s F1500
+    input:
+    - default: 5
+      name: G0 X77.94 Y-45 Z
+      parameter: height
+    name: Zero Y Axis
+    type: parametric_commands
+  - commands:
+    - G28
+    - G0 X-77.94 Y-45 Z%(height)s F1500
+    input:
+    - default: 5
+      name: G0 X-77.94 Y-45 Z
+      parameter: height
+    name: Zero X Axis
+    type: parametric_commands
+  name: Calibrate
+  type: section
+```
+If you want to use these to also jog up and down to a specific location you can remove the G28 command. 
+
 Source: [Configuration-Page](https://github.com/foosel/OctoPrint/wiki/Configuration) of this Wiki
