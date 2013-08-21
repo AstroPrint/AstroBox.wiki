@@ -19,7 +19,7 @@ Adds two controls, one parametric control for enabling the fan which also allows
 
 ## Get current position
 
-**[devel only]** Adds a command that queries the current position of the print head and extruder from the printer, parses the corresponding response and displays it in the UI.
+Adds a command that queries the current position of the print head and extruder from the printer, parses the corresponding response and displays it in the UI.
 
     - name: Get Position
       type: feedback_command
