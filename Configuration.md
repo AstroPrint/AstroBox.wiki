@@ -146,7 +146,14 @@ Controls consist at least of a name, a type and type-specific further attributes
 - `commands`: Creates a button that sends multiple defined GCODE commands to the printer when clicked
 - `parametric_command`: Creates a button that sends a parameterized GCODE command to the printer, parameters needed for the command are added to the UI as input fields, are named and can such be referenced from the command, using Python's [string formatting](http://docs.python.org/2/library/stdtypes.html#string-formatting)
 - `parametric_commands`: Like `parametric_command`, but supports multiple commands
-- `feedback_command`: Like command, but you can defined a regular expression that will be checked against messages sent by the printer and allow displaying the extracted groups in the UI, e.g. `M114` -> `ok C: X:10.00 Y:3.20 Z:5.20 E:1.24` -> `Current position is (10.00, 3.20, 5.20), E = 1.24`. Uses Python's [str.format](http://docs.python.org/2/library/string.html#format-string-syntax) method to merge the matched sub groups from the given regex (`(...)`) into the template format string.
+- `feedback_command`: Like `command`, but you can defined a regular expression that will be checked against messages sent by the printer and allow displaying the extracted groups in the UI, e.g. `M114` -> `ok C: X:10.00 Y:3.20 Z:5.20 E:1.24` -> `Current position is (10.00, 3.20, 5.20), E = 1.24`. Uses Python's [str.format](http://docs.python.org/2/library/string.html#format-string-syntax) method to merge the matched sub groups from the given regex (`(...)`) into the template format string.
+- [devel] `feedback`: Like `feedback_command`, but instead of a button to click you'll get just a display of the result of parsing the defined regex into the template. You can use this for matching against responses from the printer that come in regularly on their own (such as temperature information if you need this on the control tab as well) or are triggered by another button (e.g. for displaying variouse parameters picked from a response to an `M503` command for reading EEPROM values).
+
+----
+
+**Note**: Be careful with the excessive use of `feedback_command` and `feedback`. Every line that gets received from the printer will be matched against any of those types of custom controls that you define, and using an excessive amount of them will most probably slow down the serial printing communication, since the regex parsing is not decoupled from the communication loop.
+
+----
 
 The following example defines a control for enabling the cooling fan with a variable speed defined 
 by the user (default 255) and a control for disabling the fan, all within a section named "Fan", 
