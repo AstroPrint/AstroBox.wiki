@@ -105,7 +105,7 @@ There are three parametric commands here. The first is for updating the XYZ max 
     - default: null
       name: Type
       parameter: type
-    - defualt: null
+    - default: null
       name: Location
       parameter: location
     - default: null
