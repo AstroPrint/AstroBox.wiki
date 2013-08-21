@@ -80,4 +80,57 @@ These controls allow you to quickly move between the three points used during de
 ```
 If you want to use these to also jog up and down to a specific location you can remove the G28 command. 
 
+## Reading and Storing Repetier EEPROM values. 
+
+There are three parametric commands here. The first is for updating the XYZ max length. The second will change any value as long as you know the type, location and desired value. Finally, the last set can be used to update PID values. 
+```
+- children:
+  - commands:
+    - M206 T3 P145 X%(maxLength)s
+    - M206 T3 P149 X%(maxLength)s
+    - M206 T3 P153 X%(maxLength)s
+    - M500
+    - G28
+    input:
+    - default: null
+      name: Max Z height
+      parameter: maxLength
+    name: Set XYZ max length
+    type: parametric_commands
+  - commands:
+    - M206 T%(type)s P%(location)s X%(value)s
+    - M500
+    - G28
+    input:
+    - default: null
+      name: Type
+      parameter: type
+    - defualt: null
+      name: Location
+      parameter: location
+    - default: null
+      name: Value
+      parameter: value
+    name: EEPROM
+    type: parametric_commands
+  - commands:
+    - M206 T3 P218 X%(pgain)s
+    - M206 T3 P222 X%(igain)s
+    - M206 T3 P226 X%(dgain)s
+    - M500
+    input:
+    - default: null
+      name: P-gain
+      parameter: pgain
+    - default: null
+      name: I-gain
+      parameter: igain
+    - default: null
+      name: D-gain
+      parameter: dgain
+    name: Update PID
+    type: parametric_commands
+```
+These controls were written for a delta printer using Repetier firmware on a rambo board. Please keep that in mind if you use them.
+
 Source: [Configuration-Page](https://github.com/foosel/OctoPrint/wiki/Configuration) of this Wiki
