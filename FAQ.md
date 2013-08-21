@@ -1,12 +1,18 @@
 [WIP]
 
+----
+
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint
 
 This is normal Unix/Linux behaviour. Only processes started by the user root are allowed to bind to ports below 1024.
 
+----
+
 ### Starting OctoPrint with sudo/as root tells me "You should not run OctoPrint as root!" - why?
 
 This is intentional. It is generally not a good idea to run servers as user root, unless you really know what you are doing. No software (and this statement also includes OctoPrint) should ever be considered secure (although of course I do my best) and applications running as root on your system are potential attack vectors to really break stuff. If you do need to run OctoPrint as root (e.g. because you want to bind it to port 80 -- see above -- and running it behind something like [HAProxy](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) is not an option for whatever reason), take a look at the super secret startup option `--iknowwhatimdoing`. Note: I'm looking into privilege dropping to make running OctoPrint as user root safe.
+
+----
 
 ### I want to access my OctoPrint installation from the internet, how do I do that?
 
@@ -15,6 +21,8 @@ First of all: **Don't even think about doing that without enabling Access Contro
 Now with that being out of the way, you'll need to create a port forwarding on your router to the system (i.e. your Raspberry Pi) and the port you are running OctoPrint on. With a vanilla OctoPrint install that means you'll need to forward to port 5000. If you [configured HAProxy](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#make-everything-accessible-on-port-80) to make OctoPrint accessible on port 80, you'll need to forward to port 80.
 
 You'll also want to make sure you'll be able to reach your router/home network without having to know your current IP address. For this you'll want to use a Dynamic DNS service like http://www.noip.com/ or http://www.dnsdynamic.org. Those are services that will give you a named address like "yourName.no-ip.org". You'll need to get your router to update the address every time your IP changes (look for a "Dynamic DNS" setting in the router settings). If your router can't do it, you can also install ``ddclient`` on your RPi (see [here](http://www.ronnutter.com/raspberry-pi-ddns-client/)).
+
+----
 
 ### Does OctoPrint support Makerbot printers?
 
