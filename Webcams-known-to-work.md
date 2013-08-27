@@ -12,6 +12,6 @@ If you have webcam in use with `mjpg-streamer` that is not listed here already, 
 * Logitech Webcam C920 on a Raspberry Pi, tested by [ryanturner](http://github.com/ryanturner)
 * Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)
 * Microsoft Lifecam HD-3000, tested by Wade Hovind
-* Microsoft Livecam VX-3000, tested by [cjmarzano](https://github.com/cjmarzano)
+* Microsoft Livecam VX-3000 on a Raspberry Pi, tested by [cjmarzano](https://github.com/cjmarzano)
 * PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` to start)
 * Rocketfish 720p HD on Raspberry Pi with Occidentalis, tested by [jwygralak67](https://github.com/jwygralak67) (only tested at 640x480 resolution, so far)
