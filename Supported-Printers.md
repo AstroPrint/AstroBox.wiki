@@ -21,7 +21,7 @@ Tested and works
 * Prusa Iteration 2
   * tested by [TopherMan](https://github.com/TopherMan) & [richardjm](https://github.com/richardjm), Raspberry Pi under Raspbian, Marlin firmware on RAMPS 1.4 with baudrate of 115200.
 * Prusa i2
-  * tested by [Majkl](https://github.com/majklovec), Raspberry Pi under Raspian, Marlin firmware on Gen7 with baudrate of 230400
+  * tested by [Majkl](https://github.com/majklovec), Raspberry Pi under Raspbian, Marlin firmware on Gen7 with baudrate of 230400
 * Prusa I3
   * tested by [KenKnapp](https://github.com/KenKnapp), Debian unstable accessing a RUMBA running Marlin v1.0 with baudrate of 115200.
   * tested by [xoan](https://github.com/xoan), Arch Linux accesing a Gen7 v1.5 running Teacup Firmware with baudrate of 115200
