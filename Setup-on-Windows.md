@@ -9,4 +9,10 @@ To install OctoPrint from source under Windows, you'll need to do the following:
 5. Change into OctoPrint's source folder and perform a `pip install -r requirements.txt`
 6. Start OctoPrint via `python run.py`.
 
-You can use something like [YawCAM](http://www.yawcam.com/) for similar functionality to MJPEG-Streamer under Windows.
+You can use something like [YawCAM](http://www.yawcam.com/) for similar functionality to MJPEG-Streamer under Windows. Enable the "HTTP" and "Stream" outputs. If you leave the configured ports at their defaults, your webcam configuration section in OctoPrint's config will then have to look like the following:
+
+    webcam:
+      stream: http://<your PC's ip or hostname>:8081/video.mjpg
+      snapshot: http://localhost:8888/out.jpg
+
+If you also want to be able to use timelapsing, you'll have to obtain a Windows build of FFMPEG. Those can be found [here](http://ffmpeg.zeranoe.com/builds/).
