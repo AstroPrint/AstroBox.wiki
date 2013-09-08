@@ -1,7 +1,3 @@
-[WIP]
-
-----
-
 ### Binding to port 80 I get "Permission denied" when starting OctoPrint
 
 This is normal Unix/Linux behaviour. Only processes started by the user root are allowed to bind to ports below 1024.
@@ -29,3 +25,11 @@ You'll also want to make sure you'll be able to reach your router/home network w
 No, not out of the box. Makerbot talks s3g instead of Gcode, and while there do exist bindings for this, I do not have access to a Makerbot printer for working on an implementation, and thanks to the closed source firmware also do not have any means to otherwise determine how to talk to those printers.
 
 My suggestion is, if you want to use OctoPrint with a Makerbot printer you either try to figure out how to put some open firmware like Marlin on it, switch to an opensource printer (I can highly recommend the Ultimaker) or -- if you are able to and have the time -- contribute a working alternative communication layer (I'd be happy to lend a helping hand in this).
+
+----
+
+### I can't get OctoPrint to connect to my printer
+
+First of all make sure that you are trying to connect at the correct port and baudrate. You might also want to try another host software like Printrun to make sure it is really OctoPrint that is causing the issue and not e.g. your printer.
+
+If you are running OctoPrint on a linux machine it is highly likely that you won't be able to connect at 250000 baud out of the box. The reason is that a lot of Linux distributions (including Raspbian) still provide a PySerial version (which is used by OctoPrint to connect to your printer) that doesn't support 250000 baud (which isn't a "standard" baudrate so to say). You have two options to solve this for yourself. You can either reflash your printer to a firmware using a standard baudrate like 115200 (Hint: if you are running an Ultimaker and use Cura for slicing, such a firmware image can be found in `Cura/resources/firmware/` in your Cura installation folder) or you can patch the PySerial that is used by OctoPrint. For the latter please take a look at [this post to the Mailinglist](https://groups.google.com/forum/#!msg/ultimaker/yJ7np88PLQ8/E2N45CMYWrQJ).
