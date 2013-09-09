@@ -98,14 +98,20 @@ Use the following settings to enable or disable OctoPrint features
       # Whether to enable the gcode viewer in the UI or not
       gCodeVisualizer: true
 
+      # Whether to enable the temperature graph in the UI or not
+      temperatureGraph: true
+
       # Specifies whether OctoPrint should wait for the start response from the printer before trying to send commands
-      # during connect. Can be useful if you experience timeouts during connection with defined
-      # port and baudrate, e.g. on Solidoodle
+      # during connect. 
       waitForStartOnConnect: false
 
       # Specifies whether OctoPrint should send linenumber + checksum with every command. Needed for
       # successful communication with Repetier firmware
       alwaysSendChecksum: false
+
+      # Whether to ignore the first ok after a resend response. Needed for successful communication with
+      # Repetier firmware
+      swallowOkAfterResend: false
 
       # Specifies whether support for SD printing and file management should be enabled
       sdSupport: true
