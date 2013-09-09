@@ -316,6 +316,17 @@ Use the following settings to add shell/gcode commands to be executed on certain
             - event: Connected
               command: M115,M17 printer connected!,G28
 
+### Terminal Filters
+
+Use the following settings to define a set of terminal filters to display in the terminal tab for filtering certain lines from the display terminal log. Use [Javascript regular expressions](https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions).
+
+    # A list of filters to display in the terminal tab. Defaults to the filters shown below
+    terminalFilters:
+    - name: Suppress M105 requests/responses
+      regex: '(Send: M105)|(Recv: ok T:)'
+    - name: Suppress M27 requests/responses
+      regex: '(Send: M27)|(Recv: SD printing byte)'
+
 ### API
 
 Settings for the REST API
@@ -326,3 +337,29 @@ Settings for the REST API
 
       # current API key needed for accessing the API
       apikey: ...
+
+### Development settings
+
+The following settings are only relevant to you if you want to do OctoPrint development. They currently only allow configuration of the virtual printer.
+
+    # Settings only relevant for development
+    devel:
+
+      # Settings for the virtual printer
+      virtualPrinter:
+
+        # Whether to enable the virtual printer and include it in the list of available serial connections.
+        # Defaults to false.
+        enabled: true
+
+        # Whether to send an additional "ok" after a resend request (like Repetier)
+        okAfterResend: false
+
+        # Whether to force checksums and line number in the communication (like Repetier), if set to true 
+        # printer will only accept commands that come with linenumber and checksum and throw an error for
+        # lines that don't. Defaults to false
+        forceChecksum: false
+
+        # Whether to send "ok" responses with the line number that gets acknowledged by the "ok". Defaults
+        # to false.
+        okWithLinenumber: false
