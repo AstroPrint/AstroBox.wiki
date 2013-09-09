@@ -279,7 +279,7 @@ Use the following settings to enable access control.
       
       # If set to true, will automatically log on clients originating from any of the networks defined in
       # "localNetworks" as the user defined in "autologinAs". Defaults to false.
-      autologinEnabled: true
+      autologinLocal: true
 
       # The name of the user to automatically log on clients originating from "localNetworks" as. Must
       # be the name of one of your configured users.
