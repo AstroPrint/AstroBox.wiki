@@ -19,6 +19,7 @@ Assorted Guides
 * [Setup on a BeagleBone Black running Ångström](https://github.com/foosel/OctoPrint/wiki/Setup-on-BeagleBone-Black-running-%C3%85ngstr%C3%B6m) **[WIP]**
 * [Setup on Windows](https://github.com/foosel/OctoPrint/wiki/Setup-on-Windows)
 * [Controlling a relay board from your RPi to turn the printer on/off](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
+* [Adding in on-device slicing through Octoprint's UI](https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
 
 Addons
 ------
