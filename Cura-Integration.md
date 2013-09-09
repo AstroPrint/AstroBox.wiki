@@ -6,6 +6,7 @@
 2. git clone my branch to where you want to run Octoprint from. 
     https://github.com/hendricksonrw/OctoPrint/tree/cura-integration
 3. Copy this patch to Cura to where you’ve installed Cura (you’ll have to edit cura.py using root)
+   https://github.com/daid/Cura/pull/544
    * this step could be avoided if you just want to build Cura’s development branch as Daid pulled my patch    in. Also, this could mess up your Cura installation.
 4. Start Octoprint as normal
 5. Go to the settings tab
