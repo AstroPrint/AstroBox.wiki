@@ -1,0 +1,18 @@
+# This is highly experimental
+
+## Cura Integration
+
+1. Install Cura on your Raspberry Pi
+2. git clone my branch to where you want to run Octoprint from. 
+    https://github.com/hendricksonrw/OctoPrint/tree/cura-integration
+3. Copy this patch to Cura to where you’ve installed Cura (you’ll have to edit cura.py using root)
+   * this step could be avoided if you just want to build Cura’s development branch as Daid pulled my patch    in. Also, this could mess up your Cura installation.
+4. Start Octoprint as normal
+5. Go to the settings tab
+6. Under features there is now a Cura tab
+7. You should see two settings that need to change
+    a. the location of Cura
+    b. the Cura configuration file you want to use when printing
+8. Change those settings to match
+    a. Cura should be installed here if you’re using a deb on raspbian /usr/share/cura
+9.  Fire up Octoprint and upload an STL instead of gcode and wait. It is still fairly slow compared to a faster machine (700MHz stock) but it will eventually complete
