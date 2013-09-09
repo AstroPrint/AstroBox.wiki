@@ -16,8 +16,29 @@ Use the following settings to configure the serial connection to the printer
       # Whether to automatically connect to the printer on server startup (if available)
       autoconnect: false
 
-      # whether to log whole communication to serial.log (warning: might decrease performance)
+      # Whether to log whole communication to serial.log (warning: might decrease performance)
       log: false
+
+      # Timeouts used for the serial connection to the printer, you might want to adjust these if you are
+      # experiencing connection problems
+      timeout:
+
+        # Timeout for waiting for a response from the currently tested port during autodetect, in seconds.
+        # Defaults to 0.5 sec
+        detection: 0.5
+
+        # Timeout for waiting to establish a connection with the selected port, in seconds.
+        # Defaults to 2 sec
+        connection: 2
+
+        # Timeout during serial communication, in seconds.
+        # Defaults to 5 sec
+        communication: 5
+
+      # Use this to define additional patterns to consider for serial port listing. Must be a valid
+      # "glob" pattern (see http://docs.python.org/2/library/glob.html). Defaults to not set.
+      additionalPorts:
+      - /dev/myPrinterSymlink
 
 ### Server
 
@@ -55,6 +76,19 @@ Use the following settings to configure webcam support
       
       # Whether to include a "created with OctoPrint" watermark in the generated timelapse movies
       watermark: true
+
+      # The default timelapse settings.
+      timelapse:
+
+        # The timelapse type. Can be either "off", "zchange" or "timed". Defaults to "off"
+        type: timed
+
+        # Additional options depending on the timelapse type. Currently only the "timed" timelapse takes
+        # the interval which to leave between images as option "interval", given in seconds. This example
+        # therefore configures a "Timed" timelapse with an interval of 2s. Defaults to empty.
+        options:
+          interval: 2
+
 
 ### Feature
 
@@ -147,7 +181,7 @@ Controls consist at least of a name, a type and type-specific further attributes
 - `parametric_command`: Creates a button that sends a parameterized GCODE command to the printer, parameters needed for the command are added to the UI as input fields, are named and can such be referenced from the command, using Python's [string formatting](http://docs.python.org/2/library/stdtypes.html#string-formatting)
 - `parametric_commands`: Like `parametric_command`, but supports multiple commands
 - `feedback_command`: Like `command`, but you can defined a regular expression that will be checked against messages sent by the printer and allow displaying the extracted groups in the UI, e.g. `M114` -> `ok C: X:10.00 Y:3.20 Z:5.20 E:1.24` -> `Current position is (10.00, 3.20, 5.20), E = 1.24`. Uses Python's [str.format](http://docs.python.org/2/library/string.html#format-string-syntax) method to merge the matched sub groups from the given regex (`(...)`) into the template format string.
-- [devel only] `feedback`: Like `feedback_command`, but instead of a button to click you'll get just a display of the result of parsing the defined regex into the template. You can use this for matching against responses from the printer that come in regularly on their own (such as temperature information if you need this on the control tab as well) or are triggered by another button (e.g. for displaying variouse parameters picked from a response to an `M503` command for reading EEPROM values).
+- `feedback`: Like `feedback_command`, but instead of a button to click you'll get just a display of the result of parsing the defined regex into the template. You can use this for matching against responses from the printer that come in regularly on their own (such as temperature information if you need this on the control tab as well) or are triggered by another button (e.g. for displaying variouse parameters picked from a response to an `M503` command for reading EEPROM values).
 
 ----
 
@@ -236,6 +270,23 @@ Use the following settings to enable access control.
 
       # The YAML user file to use. If left out defaults to users.yaml in the default configuration folder.
       userFile: /path/to/users.yaml
+      
+      # If set to true, will automatically log on clients originating from any of the networks defined in
+      # "localNetworks" as the user defined in "autologinAs". Defaults to false.
+      autologinEnabled: true
+
+      # The name of the user to automatically log on clients originating from "localNetworks" as. Must
+      # be the name of one of your configured users.
+      autologinAs: someUser
+    
+      # A list of networks or IPs for which an automatic logon as the user defined in "autologinAs" will 
+      # take place. If available OctoPrint will evaluate the "X-Forwarded-For" HTTP header for determining 
+      # the client's IP address (see https://code.google.com/p/haproxy-docs/wiki/forwardfor on how to
+      # configure the sending of this header in HAProxy). Defaults to 127.0.0.0/8 (so basically anything      
+      # originating from localhost).
+      localNetworks:
+      - 127.0.0.0/8
+      - 192.168.1.0/24
 
 ### Events
 
