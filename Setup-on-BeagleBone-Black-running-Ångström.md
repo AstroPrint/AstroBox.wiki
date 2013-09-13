@@ -14,7 +14,7 @@ This is **not** a "Linux for Beginners guide", those can be found for example [h
 
 ***
 
-The following setup guide was created based on the Ångström BeagleBone Black image `Angstrom-Cloud9-IDE-GNOME-eglibc-ipk-v2012.12-beaglebone-2013.05.24.img.xz` from [here](http://downloads.angstrom-distribution.org/demo/beaglebone/).
+The following setup guide was created based on the Ångström BeagleBone Black image `Angstrom-Cloud9-IDE-GNOME-eglibc-ipk-v2012.12-beaglebone-2013.05.24.img.xz` from the [angstrom archive](http://downloads.angstrom-distribution.org/demo/beaglebone/archive). Newer versions are available from the [main angstrom download site](http://downloads.angstrom-distribution.org/demo/beaglebone/). 
 
 Basic setup
 -----------
