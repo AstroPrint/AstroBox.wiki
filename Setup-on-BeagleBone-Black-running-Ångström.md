@@ -45,10 +45,19 @@ Could not fetch URL https://pypi.python.org/simple/flask/: There was a problem c
 <urlopen error [Errno 1] _ssl.c:504: error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate
 verify failed>)
 ```
-It's because your bbb thinks it's 2000. Running ntpdate is a temporary fix for this. It will reset again when the BB restarts. Here you can find [permanent solution](http://derekmolloy.ie/automatically-setting-the-beaglebone-black-time-using-ntp/)  
+It's because your bbb thinks it's 2000. Running ntpdate is a temporary fix for this. It will reset again when the BB restarts. 
 ```   
+su
 ntpdate -b -s -u pool.ntp.org
+exit
 ```
+A a more permanent solution that will sync the time when an internet connection is available:
+```   
+su
+opkg update ; opkg --force-reinstall install connman-angstrom-settings
+exit
+```
+Here you can find another [permanent solution](http://derekmolloy.ie/automatically-setting-the-beaglebone-black-time-using-ntp/) that uses NTP to sync the clock periodically. This also protects against bug clock skews due to a bug in the AM335x processor silicon.
 
 You may need to add the pi user to the dialout group and tty so that the user can access the serial ports:
 
