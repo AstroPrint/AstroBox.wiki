@@ -32,7 +32,7 @@ For the basic package you'll need Python 2.7 (should be installed by default), p
     su
     opkg update
     opkg upgrade
-    opkg install python python-modules python-pyserial python-numpy python-setuptools git
+    opkg install python python-modules python-pyserial python-numpy python-setuptools python-misc git
 
 It might be that you'll have to adjust `/usr/bin/easy_install`. If it starts with `#!/usr/bin/python-native/python` you'll have to change that to `/usr/bin/python`. After that continue with the following commands:
 
@@ -50,7 +50,7 @@ Could not fetch URL https://pypi.python.org/simple/flask/: There was a problem c
 <urlopen error [Errno 1] _ssl.c:504: error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate
 verify failed>)
 ```
-It's because your bbb thinks it's 2000. Running ntpdate is a temporary fix for this. It will reset again when the BB restarts.  
+It's because your bbb thinks it's 2000. Running ntpdate is a temporary fix for this. It will reset again when the BB restarts. Here you can find [permanent solution](http://derekmolloy.ie/automatically-setting-the-beaglebone-black-time-using-ntp/)  
 ```   
 ntpdate -b -s -u pool.ntp.org
 ```
