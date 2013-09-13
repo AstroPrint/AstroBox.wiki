@@ -31,7 +31,6 @@ For the basic package you'll need Python 2.7 (should be installed by default), p
     cd ~
     su
     opkg update
-    opkg upgrade
     opkg install python python-modules python-pyserial python-numpy python-setuptools python-misc git
 
 It might be that you'll have to adjust `/usr/bin/easy_install`. If it starts with `#!/usr/bin/python-native/python` you'll have to change that to `/usr/bin/python`. After that continue with the following commands:
