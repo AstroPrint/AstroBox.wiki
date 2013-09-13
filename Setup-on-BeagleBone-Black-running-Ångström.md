@@ -101,7 +101,7 @@ If you also want webcam and timelapse support, you'll need to download and compi
     opkg install subversion libjpeg-dev imagemagick
     exit
     svn checkout svn://svn.code.sf.net/p/mjpg-streamer/code/ mjpg-streamer-code
-    mjpg-streamer-code/mjpg-streamer-experimental
+    cd mjpg-streamer-code/mjpg-streamer-experimental
     make
 
 This should hopefully run through without any compilation errors. You should then be able to start the webcam server:
