@@ -96,14 +96,13 @@ If you also want webcam and timelapse support, you'll need to download and compi
     su
     opkg install subversion libjpeg-dev imagemagick
     exit
-    wget -Omjpg-streamer.tar.gz http://mjpg-streamer.svn.sourceforge.net/viewvc/mjpg-streamer/mjpg-streamer/?view=tar
-    tar xfz mjpg-streamer.tar.gz
-    cd mjpg-streamer
+    svn checkout svn://svn.code.sf.net/p/mjpg-streamer/code/ mjpg-streamer-code
+    mjpg-streamer-code/mjpg-streamer-experimental
     make
 
 This should hopefully run through without any compilation errors. You should then be able to start the webcam server:
 
-    beaglebone:~/mjpg-streamer $ ./mjpg_streamer -i "./input_uvc.so" -o "./output_http.so"
+    beaglebone:~/mjpg-streamer-experimental $ ./mjpg_streamer -i "./input_uvc.so" -o "./output_http.so"
     MJPG Streamer Version: svn rev:
      i: Using V4L2 device.: /dev/video0
      i: Desired Resolution: 640 x 480
