@@ -19,7 +19,7 @@ I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbia
     sudo apt-get install subversion
     svn checkout svn://svn.code.sf.net/p/pyserial/code/trunk pyserial-code
     cd pyserial-code
-    wget -O pyserial.patch      http://sourceforge.net/p/pyserial/patches/_discuss/thread/ed3fb0de/f4fd/attachment/pyserial.patch
+    wget -O pyserial.patch http://sourceforge.net/p/pyserial/patches/_discuss/thread/ed3fb0de/f4fd/attachment/pyserial.patch
     patch -p0 < pyserial.patch
     cd pyserial
     python setup.py build
