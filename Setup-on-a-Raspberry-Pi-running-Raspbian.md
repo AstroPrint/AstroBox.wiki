@@ -14,7 +14,16 @@ This is **not** a "Linux for Beginners guide", those can be found for example [h
 
 ***
 
-I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbian.org/). I recommend to use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud in all Linux distributions yet (Raspbian being not one of them, at least according to my experience). 
+I currently run OctoPrint on a Raspberry Pi running Raspbian (http://www.raspbian.org/). I recommend to use a maximum baudrate of 115200 baud in your printer firmware, as the used Python serial module does not support 250000 baud in all Linux distributions yet (Raspbian being not one of them, at least according to my experience). You can patch Pyserial to make OctoPrint work at 250000 baud:
+
+    sudo apt-get install subversion
+    svn checkout svn://svn.code.sf.net/p/pyserial/code/trunk pyserial-code
+    cd pyserial-code
+    wget -O pyserial.patch      http://sourceforge.net/p/pyserial/patches/_discuss/thread/ed3fb0de/f4fd/attachment/pyserial.patch
+    patch -p0 < pyserial.patch
+    cd pyserial
+    python setup.py build
+    sudo python setup.py install
 
 Basic setup
 -----------
