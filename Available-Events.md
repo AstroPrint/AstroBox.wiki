@@ -46,7 +46,7 @@ See furthermore [Cookbook: Useful Eventhooks](https://github.com/foosel/OctoPrin
   * `PrintStarted`: a print has started
   * `PrintFailed`: a print failed
   * `PrintDone`: a print completed successfully
-  * `Cancelled`: the print has been cancelled via the cancel button
+  * `PrintCancelled`: the print has been cancelled via the cancel button
   * `Home`: the head has gone home via G28
   * `ZChange`: the printer's Z-Height has changed (new layer)
   * `Paused`: the print has been paused
