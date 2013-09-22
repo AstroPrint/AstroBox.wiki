@@ -93,9 +93,8 @@ If you also want webcam and timelapse support, you'll need to download and compi
 
     cd ~
     sudo apt-get install subversion libjpeg8-dev imagemagick libav-tools
-    wget -O mjpg-streamer.tar.gz http://mjpg-streamer.svn.sourceforge.net/viewvc/mjpg-streamer/mjpg-streamer/?view=tar
-    tar xfz mjpg-streamer.tar.gz
-    cd mjpg-streamer
+    git clone https://github.com/jacksonliam/mjpg-streamer.git
+    cd mjpg-streamer/mjpg-streamer-experimental
     make
 
 This should hopefully run through without any compilation errors. You should then be able to start the webcam server using:
@@ -141,7 +140,7 @@ Until I (or someone else) come around to creating a initscript, you'll have to a
 
     #!/bin/sh
     OCTOPRINT_HOME=/home/pi/OctoPrint
-    MJPEG_STREAMER_HOME=/home/pi/mjpg-streamer
+    MJPEG_STREAMER_HOME=/home/pi/mjpg-streamer/mjpg-streamer-experimental
     
     # start mjpeg streamer
     $MJPEG_STREAMER_HOME/mjpg_streamer -i "$MJPEG_STREAMER_HOME/input_uvc.so -r SXGA -f 15" -o "$MJPEG_STREAMER_HOME/output_http.so" &
