@@ -20,6 +20,7 @@ Assorted Guides
 * [Setup on Windows](https://github.com/foosel/OctoPrint/wiki/Setup-on-Windows)
 * [Controlling a relay board from your RPi to turn the printer on/off](https://github.com/foosel/OctoPrint/wiki/Controlling-a-relay-board-from-your-RPi)
 * [Adding in on-device slicing through Octoprint's UI](https://github.com/foosel/OctoPrint/wiki/Cura-Integration)
+* [Setup OctoPrint with Smoothie](https://github.com/foosel/OctoPrint/wiki/Setup-OctoPrint-with-Smoothie)
 
 Addons
 ------
