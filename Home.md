@@ -15,6 +15,7 @@ Configuring OctoPrint
 Assorted Guides
 ---------------
 
+* [How to use Github](http://opentechschool.github.io/social-coding/)
 * [Setup on a Raspberry Pi running Raspbian](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
 * [Setup on a BeagleBone Black running Ångström](https://github.com/foosel/OctoPrint/wiki/Setup-on-BeagleBone-Black-running-%C3%85ngstr%C3%B6m) **[WIP]**
 * [Setup on Windows](https://github.com/foosel/OctoPrint/wiki/Setup-on-Windows)
