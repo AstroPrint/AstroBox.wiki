@@ -1,5 +1,7 @@
 If not specified via the commandline, the configfile `config.yaml` for OctoPrint is expected in its settings folder, which is located at `~/.octoprint` on Linux, at `%APPDATA%/OctoPrint` on Windows and at `~/Library/Application Support/OctoPrint` on MacOS.
 
+Note that many of these settings are available from the "Settings" menu in OctoPrint itself.
+
 The following example config should explain the available options, most of which can also be configured via the settings dialog within OctoPrint:
 
 ### Serial
