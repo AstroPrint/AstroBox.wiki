@@ -23,7 +23,7 @@ Adds a system command to the "System" dropdown that reboots the host OctoPrint i
 
 Then add this to the system commands section in `config.yaml`:
 
-    - name: Shutdown
+    - name: Reboot
       action: reboot
       command: sudo shutdown -r now
       confirm: You are about to reboot the system.
