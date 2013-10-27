@@ -1,7 +1,9 @@
 Welcome to the OctoPrint wiki!
 
-[Frequently Asked Questions](https://github.com/foosel/OctoPrint/wiki/FAQ)
+[Frequently Asked Questions](https://github.com/foosel/OctoPrint/wiki/How-to-file-a-bug-report)
 --------------------------------------------------------------------------
+
+[How To File A Bug Report (READ THIS!)]()
 
 Configuring OctoPrint
 ---------------------
