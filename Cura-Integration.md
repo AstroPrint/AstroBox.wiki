@@ -3,7 +3,7 @@
 ## Cura Integration
 
 1. Install Cura on your Raspberry Pi
-2. git clone the slicerSupport branch
+2. git clone the devel branch
 3. Copy this patch to Cura to where you’ve installed Cura (you’ll have to edit cura.py using root)
    https://github.com/daid/Cura/pull/544
    * this step could be avoided if you just want to build Cura’s development branch as Daid pulled my patch    in. Also, this could mess up your Cura installation.
