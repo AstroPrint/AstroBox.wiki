@@ -32,3 +32,6 @@ NOTE: DO NOT use the "Upload to SD" button--it won't break anything, but it won'
 11. Once the file is uploaded, click on the SD card icon, and click "Refresh SD". If the newly-uploaded file does not appear, wait a few seconds and try again. If it still does not appear, confirm that the upload folder is set correctly. If it is, perform the command "sudo sync" on your server to force a sync.
 
 12. You can now print the file. Each file will appear twice, since the local file system and the SD card are the same thing, so either set the file tab to only show files stored on SD, or be sure to select the copy of the file with "n/a" as the size.
+
+
+NOTE: the folks developing Smoothie do not recommend having the MSD mounted while printing from SD, which is what happens if you follow these directions. I ([TopherMan](https://github.com/TopherMan/)) have not had issues yet after a month of continuous use, though I do not upload or interact with the files in any way while printing.
