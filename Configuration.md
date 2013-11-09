@@ -69,7 +69,7 @@ Use the following settings to configure the server
 
 ----
 
-Note: If you want to run OctoPrint behind a reverse proxy such as nginx or haproxy and use a different baseUrl than the server root `/`. You have two options to achieve this.
+*Note*: If you want to run OctoPrint behind a reverse proxy such as nginx or haproxy and use a different baseUrl than the server root `/`. You have two options to achieve this.
 
 The better approach is to make your proxy send a couple of custom headers with each forwarded requests:
 
