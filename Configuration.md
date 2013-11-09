@@ -53,8 +53,44 @@ Use the following settings to configure the server
       # Use this option to define the port to which to bind the server, defaults to 5000
       port: 5000
 
+      # [devel] Use this option to define an optional baseUrl (with a leading /, so absolute to your
+      # server's root) under which to run OctoPrint. This should only be needed if you want to run 
+      # OctoPrint behind a reverse proxy under a different root endpoint than `/` and can't configure 
+      # said reverse proxy to send `X-Script-Name` and `X-Scheme` HTTP headers with 
+      # forwarded requests (see below). Defaults to an empty string and therefore the server root.
+      baseUrl: /octoprint
+
+      # [devel] Use this option to define an optional URL scheme under which to run OctoPrint.
+      # Should only be needed for use with reverse proxies, see above.
+      scheme: http
+
       # will be automatically set to false once the first-run-wizard has been completed
       firstRun: true
+
+----
+
+Note: If you want to run OctoPrint behind a reverse proxy such as nginx or haproxy and use a different baseUrl than the server root `/`. You have two options to achieve this.
+
+The better approach is to make your proxy send a couple of custom headers with each forwarded requests:
+
+  * `X-Script-Name`: should contain your custom baseUrl (absolute server path), e.g. `/octoprint`
+  * `X-Scheme`: should contain your custom URL scheme to use (if different from `http`), e.g. `https`
+
+If you use these headers OctoPrint will work both via the reverse proxy as well as when called directly.
+
+For Nginx an example configuration is this:
+
+    location /octoprint {
+      proxy_pass http://<your RasPi's IP>:5000;
+      proxy_set_header Host $host;
+      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+      proxy_set_header X-Scheme $scheme;
+      proxy_set_header X-Script-Name /octoprint;
+    }
+
+Alternatively (e.g. if you don't have access to your reverse proxies configuration to adjust these settings), you may also use the `baseUrl` and `scheme` configuration settings as stated above. Take note that in this case OctoPrint will only work if called via the new baseUrl.
+
+----
 
 ### Webcam
 
