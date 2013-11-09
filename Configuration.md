@@ -78,6 +78,16 @@ The better approach is to make your proxy send a couple of custom headers with e
 
 If you use these headers OctoPrint will work both via the reverse proxy as well as when called directly.
 
+For HAProxy you may send these headers with a configuration like the following:
+
+    backend octoprint
+      acl  is-ssl  dst_port 443
+      reqrep ^([^\ :]*)\ /(.*)  \1\ /\2
+      reqadd X-Script-Name:\ /octoprint
+      reqadd X-Scheme:\ https  if is-ssl
+      option forwardfor
+      server octoprint1 127.0.0.1:5000
+
 For Nginx an example configuration is this:
 
     location /octoprint {
