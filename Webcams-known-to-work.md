@@ -1,6 +1,8 @@
 While OctoPrint doesn't directly support webcams, using a webcam together with [`mjpg-streamer`](http://sourceforge.net/apps/mediawiki/mjpg-streamer/index.php?title=Main_Page) is the recommended procedure to get visual feedback.
 
-If you have webcam in use with `mjpg-streamer` that is not listed here already, please add it to help people get a grasp of what works.
+If you have a webcam in use with `mjpg-streamer` that is not listed here already, please add it to help people get a grasp of what works.
+
+You might have to play around with mjpg-streamer's [configuration parameters](https://github.com/foosel/OctoPrint/wiki/MJPG-Streamer-configuration) to get a cam to work. If so, please document the options you used here as well.
 
 # Tested and works
 * IP Camera (adding your external ip address and port into the stream url (e.g http://224.127.1323.151:82/nphMotionJpeg?Resolution=640x480) tested by [LocalSpice](https://github.com/LocalSpice)    
