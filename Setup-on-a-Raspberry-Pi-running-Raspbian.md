@@ -197,7 +197,7 @@ Setup on Raspbian is as follows:
 
     pi@raspberrypi ~ $ sudo apt-get install haproxy
 
-I'm using the following configuration in `/etc/haproxy/haproxy.cfg`:     
+I'm using the following configuration in `/etc/haproxy/haproxy.cfg`, for further examples take a look [here](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples#haproxy):     
 
     global
             maxconn 4096
@@ -227,6 +227,7 @@ I'm using the following configuration in `/etc/haproxy/haproxy.cfg`:
 
     backend octoprint
             reqrep ^([^\ :]*)\ /octoprint/(.*)     \1\ /\2
+            option forwardfor
             server octoprint1 127.0.0.1:5000
 
     backend webcam
