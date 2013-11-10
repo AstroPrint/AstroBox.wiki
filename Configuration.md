@@ -69,36 +69,14 @@ Use the following settings to configure the server
 
 ----
 
-*Note*: If you want to run OctoPrint behind a reverse proxy such as nginx or haproxy and use a different baseUrl than the server root `/`. You have two options to achieve this.
+*Note*: If you want to run OctoPrint behind a reverse proxy such as HAProxy or Nginx and use a different base URL than the server root `/` you have two options to achieve this. One approach is using the configuration settings `baseUrl` and `scheme` mentioned above in which OctoPrint will only work under the configured base URL.
 
-The better approach is to make your proxy send a couple of custom headers with each forwarded requests:
+The second and better approach is to make your proxy send a couple of custom headers with each forwarded requests:
 
   * `X-Script-Name`: should contain your custom baseUrl (absolute server path), e.g. `/octoprint`
   * `X-Scheme`: should contain your custom URL scheme to use (if different from `http`), e.g. `https`
 
-If you use these headers OctoPrint will work both via the reverse proxy as well as when called directly.
-
-For HAProxy you may send these headers with a configuration like the following:
-
-    backend octoprint
-      acl  is-ssl  dst_port 443
-      reqrep ^([^\ :]*)\ /(.*)  \1\ /\2
-      reqadd X-Script-Name:\ /octoprint
-      reqadd X-Scheme:\ https  if is-ssl
-      option forwardfor
-      server octoprint1 127.0.0.1:5000
-
-For Nginx an example configuration is this:
-
-    location /octoprint {
-      proxy_pass http://<your RasPi's IP>:5000;
-      proxy_set_header Host $host;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header X-Scheme $scheme;
-      proxy_set_header X-Script-Name /octoprint;
-    }
-
-Alternatively (e.g. if you don't have access to your reverse proxies configuration to adjust these settings), you may also use the `baseUrl` and `scheme` configuration settings as stated above. Take note that in this case OctoPrint will only work if called via the new baseUrl.
+If you use these headers OctoPrint will work both via the reverse proxy as well as when called directly. Take a look [here](https://github.com/foosel/OctoPrint/wiki/Reverse-proxy-configuration-examples) on a couple of examples on how to configure this.
 
 ----
 
