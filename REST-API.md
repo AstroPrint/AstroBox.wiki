@@ -21,3 +21,9 @@ In order to be able to use the API, it needs to be enabled in the configuration 
 
   * Endpoint: `http://<baseurl>/api/state`
   * Method: `GET`
+
+
+## Examples
+  * Enable the API in Settings.  Then simply access this URL, replacing putting your API key in the right place:  
+  * http://localhost:5000/api/state?apikey=PUT_YOUR_API_KEY_HERE
+
