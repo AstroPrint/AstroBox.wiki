@@ -15,7 +15,9 @@ This is **not** a "Linux for Beginners guide", those can be found for example [h
 
 ***
 
-I currently run OctoPrint on a Cosino board with Mega 2560 extension running Debian (http://www.cosino.it/). I use a maximum baudrate of 115200 baud in my printer firmware (maybe you can use 250000 baud too, but **this featured is not tested yet!** So you are warned).
+I currently run OctoPrint on a Cosino board with Mega 2560 extension running Debian (see [here](http://www.cosino.it/cosino-documentation/miscellaneous/76-running-debian-on-cosino.html) if you still haven't it).
+
+I use a maximum baudrate of 115200 baud in my printer firmware (maybe you can use 250000 baud too, but **this featured is not tested yet!** So you are warned).
 
 ***
 
@@ -51,6 +53,14 @@ Now you should be able to start the OctoPrint server:
     * Running on http://0.0.0.0:5000/
 
 Of course, on the OctoPrint web page you should select serial port `/dev/ttyUSB0` in order to get access to the Mega 2560 CPU.
+
+***
+
+Note: after power up the Mega 2560 CPU is kept in reset by Cosino's CPU so you may experience that Mega 2560 will not respond to Octoprint. In this case my should add a reset before launching Octoprint by using command:
+
+    mega2560.sh reset
+
+***
 
 ## Updating
 
