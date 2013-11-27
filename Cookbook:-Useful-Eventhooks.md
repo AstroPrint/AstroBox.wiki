@@ -31,3 +31,24 @@ The event hook will just do a simple CURL request:
       event: PrintDone
 
 The printer will send a notification to all phones logged in to your account. If you've got a Pebble smartwatch, you can enable the app to relay the notification there too.
+
+## Push notifications to iOS via Mail
+
+Pushover is nice, but not free. 
+
+Set up a iCloud email address and use the following code to get install email alerts to your iDevice, make sure your account is set to push.
+> 
+  events:
+
+  systemCommandTrigger:
+
+    enabled: true
+
+    subscriptions:
+
+    - command: mail -s "3DPrint of %(filename)s DONE!" notestt@me.com < /dev/n      
+
+     event: PrintDone
+
+(Make sure there are no tabs in the code)
+Make sure you install sstmp and edit the config with your email account information. I use my gmail account.
