@@ -42,7 +42,7 @@ Set up a iCloud email address and use the following code to get install email al
       systemCommandTrigger:
         enabled: true
         subscriptions:
-        - command: mail -s "3DPrint of %(filename)s DONE!" notestt@me.com < /dev/null
+        - command: mail -s "3DPrint of %(filename)s DONE!" YOUR_EMAIL@me.com < /dev/null
           event: PrintDone
 
 (Make sure there are no tabs in the code)
