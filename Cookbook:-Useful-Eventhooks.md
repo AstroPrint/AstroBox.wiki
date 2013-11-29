@@ -36,7 +36,7 @@ The printer will send a notification to all phones logged in to your account. If
 
 Pushover is nice, but not free. 
 
-Set up a iCloud email address and use the following code to get install email alerts to your iDevice, make sure your account is set to push.
+Set up a iCloud email address and use the following code to get instant email alerts to your iDevice, make sure your account is set to push.
 
     events:
       systemCommandTrigger:
