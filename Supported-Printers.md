@@ -83,6 +83,8 @@ Tested and works
    * Raspberry Pi under Raspian, Marlin Firmware (custom) with baudrate of 250000 (auto). Webcam is working after a bit of work. (Tested at [Dallas Makerspace](dallasmakerspace.org) by wpetefish and digitalw00t)
 * MakerGear M2  
    * Raspberry Pi w/ Raspbian @ 115200 baud - tested by [ehegstrom](https://github.com/ehegstrom/) 2013-08-03
+* Leapfrog Creatr  
+   * Raspberry Pi w/ Raspbian @ 115200 baud - tested by [devcollectief](https://github.com/devcollectief/) 2013-12-08
 
 Tested and definitely works not
 -------------------------------
