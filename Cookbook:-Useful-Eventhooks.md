@@ -45,6 +45,8 @@ Set up a iCloud email address and use the following code to get instant email al
         - command: mail -s "3DPrint of %(filename)s DONE!" YOUR_EMAIL@me.com < /dev/null
           event: PrintDone
 
+If you prefer a slightly quicker alert then change 'PrintDone' to 'Alert' and put a M300 command at the start of your end code.
+
 (Make sure there are no tabs in the code)
 
 Make sure you install sstmp and edit the config with your email account information. I use my gmail account.
