@@ -12,6 +12,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Logitech QuickCam Ultra Vision SE on a Raspberry Pi, tested by [fractalclockwork] (https://github.com/fractalclockwork)
 * Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel)
 * Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner)
+* Logitech 1080p Webcam Pro C910 on a Raspberry Pi, tested by [alexncus] (https://github.com/alexncus)
 * Logitech Webcam C920 on a Raspberry Pi, tested by [ryanturner](http://github.com/ryanturner)
 * Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)
 * Microsoft Lifecam HD-3000, tested by Wade Hovind (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work)
