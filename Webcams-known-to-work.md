@@ -15,6 +15,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Logitech 1080p Webcam Pro C910 on a Raspberry Pi, tested by [alexncus] (https://github.com/alexncus)
 * Logitech Webcam C920 on a Raspberry Pi, tested by [ryanturner](http://github.com/ryanturner)
 * Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)
+  * sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270
 * Microsoft Lifecam HD-3000, tested by Wade Hovind (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work)
 * Microsoft Lifecam VX-3000 on a Raspberry Pi, tested by [cjmarzano](https://github.com/cjmarzano)
 * PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` to start)
