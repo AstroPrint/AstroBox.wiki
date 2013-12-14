@@ -20,3 +20,4 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Microsoft Lifecam VX-3000 on a Raspberry Pi, tested by [cjmarzano](https://github.com/cjmarzano)
 * PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` to start)
 * Rocketfish 720p HD on Raspberry Pi with Occidentalis, tested by [jwygralak67](https://github.com/jwygralak67) (only tested at 640x480 resolution, so far)
+* Gigaware - 25-496 (1.3MP) on a Rasberry Pi, tested by [engunneer](use `./mjpg_streamer -i "./input_uvc.so -y -r 640x480 -f 10" -o "./output_http.so -w www"` to start)
