@@ -17,6 +17,7 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Microsoft Lifecam Cinema on Raspberry Pi, tested by [foosel](https://github.com/foosel)
   * sometimes doesn't startup nicely on Linux/Raspbian, switched to a Logitech C270
 * Microsoft LifeCam Cinema on CubieBoard2 1280x720 @ 10-15fps, tested by [chron0](https://github.com/chron0)
+  `./mjpg_streamer -i "input_uvc.so -d /dev/video0 -r 1280x720 -f 20" -o "output_http.so -p 8080"`
 * Microsoft Lifecam HD-3000, tested by Wade Hovind (Wade, please post your parameters, [byteborg](https://github.com/byteborg) can't get it to work)
 * Microsoft Lifecam VX-3000 on a Raspberry Pi, tested by [cjmarzano](https://github.com/cjmarzano)
 * PlayStation Eye on Raspberry Pi, tested by [gluetolf](https://github.com/gluetolf) (use `./mjpg_streamer -i "./input_uvc.so **-q 75**" -o "./output_http.so"` to start)
