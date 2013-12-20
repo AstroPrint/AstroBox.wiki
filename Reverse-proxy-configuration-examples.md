@@ -62,6 +62,7 @@ If you also want to run it SSL encrypted with HAProxy being the SSL terminator, 
 ----
 
 **Disclaimer:** I so far haven't gotten Nginx to properly work with OctoPrint's websockets, they just close down after a couple of seconds with below configuration. Since I actually use HAProxy for my OctoPrint proxying I haven't yet looked further into this issue. If you happen to have solved it, please update the documentation below.
+**Update:** The following is a working, websocket-enabled config, tested with nginx/1.4.3 listening on 0.0.0.0:80 in front of octoprint listenting to 127.0.0.1:5000. If someone else can verify it, please remove this and the above note.
 
 ----
 
@@ -78,7 +79,12 @@ For Nginx the basic forwarding configuration is something like this:
         default_type       application/octet-stream;
         sendfile           on;
         keepalive_timeout  65;
-    
+
+        map $http_upgrade $connection_upgrade {
+            default upgrade;
+            '' close;
+        }
+  
         upstream "octoprint" {
             server 127.0.0.1:5000;
         }
@@ -90,28 +96,23 @@ For Nginx the basic forwarding configuration is something like this:
         server {
             listen       80;
             server_name  localhost;
-    
-            location /octoprint/ {
-                proxy_pass http://octoprint/;
-                proxy_set_header Host $host;
-                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_set_header X-Scheme $scheme;
-                proxy_set_header X-Script-Name /octoprint;
+       	    client_max_body_size 25M;
+            
+            location /sockjs {
+                proxy_pass http://octoprint;   # NO trailing slash here!
+                proxy_http_version 1.1; 
+                proxy_set_header Upgrade $http_upgrade;    
+                proxy_set_header Connection $connection_upgrade;    
             }
-    
+
             location /webcam/ {
                 proxy_pass http://mjpg-streamer/;
             }
-    
-            # sockjs
-            location /sockjs {
-                proxy_pass http://octoprint;
-                proxy_http_version 1.1;
-                proxy_redirect off;
-                proxy_set_header Upgrade $http_upgrade;
-                proxy_set_header Connection "upgrade";
-                proxy_set_header Host $http_host;
-                proxy_set_header X-Real-IP $remote_addr;
+
+            location / {
+                proxy_pass http://octoprint/;
+                proxy_set_header Host $host;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
             }
     
             # redirect server error pages to the static page /50x.html
