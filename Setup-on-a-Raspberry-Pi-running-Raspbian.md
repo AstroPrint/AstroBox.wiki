@@ -136,6 +136,12 @@ Note: Midori will not allow you to see the webcam picture. Chromium works althou
 Automatic start up
 ------------------
 
+----
+
+**Documentation needs update**: There now exists an official init script for OctoPrint (`scripts/octoprint.init` and `scripts/octoprint.default`). The same is available for `mjpg-streamer` at [this gist](https://gist.github.com/foosel/8185988). Those scripts should be copied to `/etc/init.d/` respectively `/etc/default/` and the service(s) then added to autostart using `sudo update-rc.d <service> defaults`. The instructions below have to be adjusted with a full list of commands.
+
+----
+
 Until I (or someone else) come around to creating a initscript, you'll have to add the startup commands to `/etc/rc.local` in order to make OctoPrint start up on boot. Create a script `/home/pi/bin/octoprint` with the following contents: 
 
     #!/bin/sh
