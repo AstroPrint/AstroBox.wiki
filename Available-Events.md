@@ -139,6 +139,7 @@ then you'll be able to access the filename via the placeholder `{file}` and the 
     * `PrintDone`: a print completed successfully. Payload:
       * `file`: the file's name
       * `origin`: the origin of the file, either `local` or `sdcard`
+      * `time`: the time needed for the print, in seconds (float)
     * `PrintCancelled`: the print has been cancelled via the cancel button. Payload:
       * `file`: the file's name
       * `origin`: the origin of the file, either `local` or `sdcard`
@@ -188,6 +189,8 @@ then you'll be able to access the filename via the placeholder `{file}` and the 
     * `SlicingDone`: the slicing of a file has completed. Payload:
       * `stl`: the STL's filename
       * `gcode`: the sliced GCODE's filename
+      * `time`: the time needed for slicing, in seconds (float)
     * `SlicingFailed`: the slicing of a file has failed. Payload:
       * `stl`: the STL's filename
       * `gcode`: the sliced GCODE's filename
+      * `reason`: the reason for the slicing having failed
