@@ -19,6 +19,30 @@ After that, you'll need to add the following event subscription to `events > sys
 
 Substitute `<yourUser>` and `<yourPassword>` with your YouTube username and password respectively. If you are using Google's two factor authentication, you'll need to create an [application password](https://accounts.google.com/b/0/IssuedAuthSubTokens#accesscodes) to use here. If you want to make your movie unlisted, add `--unlisted` after the `keywords`, if you want to make it private, add `--private`.
 
+## Send an email incl. a snapshot of the printed object upon print completion
+
+Note: This receipt explains things for a Raspbian/OctoPi-based setup. It also assumes that you've got `mjpg-streamer` setup as explained [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#webcam) and listening on port 8080.
+
+First you'll need to install a couple of new packages on your system in order to be able to send emails. Open an SSH session into your Pi (or alternatively open a terminal on it if it happens to be connected to monitor, mouse and keyboard). Then:
+
+    sudo apt-get install ssmtp mailutils mpack
+
+Modify `/etc/ssmtp/ssmtp.conf` according to the settings needed to send mail via your mail provider. For Gmail it must look something like this:
+
+    AuthMethod=LOGIN
+    AuthUser=<your gmail address>
+    AuthPass=<your gmail password>
+    UseTLS=YES
+    UseSTARTTLS=YES
+    mailhub=smtp.gmail.com:587
+
+Add the following line to your [system command triggers](https://github.com/foosel/OctoPrint/wiki/Configuration#events) in `config.yaml`, substituting `<your mail address>` with your email address where you'd like to get the mail sent to.
+
+    - event: PrintDone
+      command: curl -o /tmp/printDone.jpg "http://localhost:8080/?action=snapshot" && mpack -s "Print of %(filename)s finished" /tmp/printDone.jpg <your mail address>
+
+This will send you an email with a subject of "Print of `<printed gcode file>` finished" and a webcam snapshot of the webcam attached each time a print finishes.
+
 ## Push notifications for Android / iOS via Pushover
 
 [Pushover](https://pushover.net) is an application that lets you push notifications to your Android or iOS device via a simple REST endpoint. 
@@ -49,4 +73,4 @@ If you prefer a slightly quicker alert then change 'PrintDone' to 'Alert' and pu
 
 (Make sure there are no tabs in the code)
 
-Make sure you install sstmp and edit the config with your email account information. I use my gmail account.
+Make sure you install sstmp and edit the config with your email account information. I use my gmail account. See "Send an email incl. a snapshot of the printed object upon print completion" above for instructions.
