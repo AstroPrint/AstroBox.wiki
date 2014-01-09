@@ -2,7 +2,7 @@
 
 **Note**: The payload available on OctoPrint's events has been modified significantly in the `devel` branch. I'm still still looking into an automatic conversion from the old to the new format, until then, sorry for the breaking changes, but the existing approach was not flexible enough for future development. 
 
-You can find a documentation of the new payload and placeholder format [below](#devel-branch).
+You can find a documentation of the new payload and placeholder format [below](https://github.com/foosel/OctoPrint/wiki/Available-Events#devel-branch).
 
 ----
 
