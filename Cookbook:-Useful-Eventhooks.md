@@ -19,6 +19,15 @@ After that, you'll need to add the following event subscription to `events > sys
 
 Substitute `<yourUser>` and `<yourPassword>` with your YouTube username and password respectively. If you are using Google's two factor authentication, you'll need to create an [application password](https://accounts.google.com/b/0/IssuedAuthSubTokens#accesscodes) to use here. If you want to make your movie unlisted, add `--unlisted` after the `keywords`, if you want to make it private, add `--private`.
 
+----
+
+Version for `devel` branch ([different placeholders](https://github.com/foosel/OctoPrint/wiki/Available-Events#placeholders-1)):
+
+    - command: 'youtube-upload --email="<yourUser>" --password="<yourPassword>" --title="Timelapse: {gcode}" --description="Timelapse of {gcode}, printed and recorded via OctoPrint" --category="Tech" --keywords=OctoPrint "{movie}"'
+      event: MovieDone
+
+----
+
 ## Send an email incl. a snapshot of the printed object upon print completion
 
 Note: This receipt explains things for a Raspbian/OctoPi-based setup. It also assumes that you've got `mjpg-streamer` setup as explained [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian#webcam) and listening on port 8080.
@@ -43,6 +52,15 @@ Add the following line to your [system command triggers](https://github.com/foos
 
 This will send you an email with a subject of "Print of `<printed gcode file>` finished" and a webcam snapshot of the webcam attached each time a print finishes.
 
+----
+
+Version for `devel` branch ([different placeholders](https://github.com/foosel/OctoPrint/wiki/Available-Events#placeholders-1)):
+
+    - event: PrintDone
+      command: curl -o /tmp/printDone.jpg "http://localhost:8080/?action=snapshot" && mpack -s "Print of {file} finished" /tmp/printDone.jpg <your mail address>
+
+----
+
 ## Push notifications for Android / iOS via Pushover
 
 [Pushover](https://pushover.net) is an application that lets you push notifications to your Android or iOS device via a simple REST endpoint. 
@@ -55,6 +73,15 @@ The event hook will just do a simple CURL request:
       event: PrintDone
 
 The printer will send a notification to all phones logged in to your account. If you've got a Pebble smartwatch, you can enable the app to relay the notification there too.
+
+----
+
+Version for `devel` branch ([different placeholders](https://github.com/foosel/OctoPrint/wiki/Available-Events#placeholders-1)):
+
+    - command:  curl -s -F "token=API_TOKEN" -F "user=USER_TOKEN" -F "message=Completed {file}" -F "title=OctoPrint" https://api.pushover.net/1/messages.json
+      event: PrintDone
+
+----
 
 ## Push notifications to iOS via Mail
 
@@ -74,3 +101,16 @@ If you prefer a slightly quicker alert then change 'PrintDone' to 'Alert' and pu
 (Make sure there are no tabs in the code)
 
 Make sure you install sstmp and edit the config with your email account information. I use my gmail account. See "Send an email incl. a snapshot of the printed object upon print completion" above for instructions.
+
+----
+
+Version for `devel` branch ([different placeholders](https://github.com/foosel/OctoPrint/wiki/Available-Events#placeholders-1)):
+
+    events:
+      systemCommandTrigger:
+        enabled: true
+        subscriptions:
+        - command: mail -s "3DPrint of {file} DONE!" YOUR_EMAIL@me.com < /dev/null
+          event: PrintDone
+
+----
