@@ -8,6 +8,8 @@ Tested and works
 
 * Ultimaker
   * tested by [foosel](https://github.com/foosel), Raspberry Pi under Raspbian, Marlin firmware with baudrate of 115200
+* Ultimaker2
+  * tested by [ram00n](http://www.89grad.ch/wir/team/), OctoPi, default firmware (Marlin?) with baudrate of 250000 and [RaspiCam](http://www.raspberrypi.org/camera) (Januar 12, 2014)
 * Portabee (http://portabee3dprinter.com)
   * tested by [heri16](https://github.com/heri16), OUYA game console with stock Android 4.1 OS (3.1.10 kernel) running virtualized Ubuntu 12.04 (http://linuxonandroid.org), Marlin firmware with baudrate of 250000 (auto). 
      1. [Root OUYA Android in minutes](http://forum.xda-developers.com/showpost.php?p=41412675&postcount=8)
