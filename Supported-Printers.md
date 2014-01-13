@@ -90,6 +90,8 @@ Tested and works
    * Raspberry Pi w/ Raspbian @ 115200 baud - tested by [devcollectief](https://github.com/devcollectief/) 2013-12-08
 * [Felix 2.0/3.0](http://shop.felixprinters.com/printer-kits/3d-printer-felix-3-0-diy-kit.html)
    * Cubieboard2 /w gentoo @ 250000 baud - tested by [chron0](https://github.com/chron0/) 2013-12-18 @ [Apollo-NG Hackerspace](https://apollo.open-resource.org/)
+* Velleman [K8200](http://k8200.eu)
+  * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, Stock (Marlin) firmware with baudrate of 250000 out of the box.
 
 Tested and definitely works not
 -------------------------------
