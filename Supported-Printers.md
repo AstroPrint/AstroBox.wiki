@@ -93,7 +93,7 @@ Tested and works
 * Velleman [K8200](http://k8200.eu)
   * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, Stock (Marlin) firmware with baudrate of 250000 out of the box.
 * [3DRAG] (http://3dprint.elettronicain.it/)
-  * tested by [neurohide], works flawlessly using RPi, stock firmware.Config baudrate:250000,movemement x,y,z:4800,4800,200,90,extruder:90.
+  * tested by [neurohide], works flawlessly using RPi,stock firmware.Config baudrate:250000, movement speed  x,y,z:4800,4800,200,90,extruder:90.
 
 Tested and definitely works not
 -------------------------------
