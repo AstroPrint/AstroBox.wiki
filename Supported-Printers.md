@@ -95,7 +95,7 @@ Tested and works
 * [3DRAG] (http://3dprint.elettronicain.it/)
   * tested by [neurohide], works flawlessly using RPi,stock firmware.Config baudrate:250000, movement speed  x,y,z:4800,4800,200,90,extruder:90.
 * [DiamondMind v2](http://www.mindkits.co.nz/store/3d-printing/diamondmind-3d-printer)
-   * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ), works flawlessly using RPi,stock firmware and all defaults.Config baudrate:115200.  
+   * tested by [RuralGeekNZ](https://github.com/RuralGeekNZ). Customized Repetier firmware (0.82.2) on RAMPS v1.4 electronics. Config baudrate:115200. Works flawlessly using RPi and all defaults.  
 
 Tested and definitely works not
 -------------------------------
