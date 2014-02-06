@@ -94,6 +94,8 @@ Tested and works
   * tested by [magu](https://github.com/magu), Raspberry Pi under Raspbian, Stock (Marlin) firmware with baudrate of 250000 out of the box.
 * [3DRAG] (http://3dprint.elettronicain.it/)
   * tested by [neurohide], works flawlessly using RPi,stock firmware.Config baudrate:250000, movement speed  x,y,z:4800,4800,200,90,extruder:90.
+* [DiamondMind v2] (http://www.mindkits.co.nz/store/3d-printing/diamondmind-3d-printer)
+   * tested by [RuralGeekNZ], works flawlessly using RPi,stock firmware and all defaults.Config baudrate:115200.  
 
 Tested and definitely works not
 -------------------------------
