@@ -33,6 +33,7 @@ For the basic package you'll need Python 2.7 (should be installed by default), p
     opkg update
     opkg install python python-modules python-pyserial python-numpy python-setuptools python-misc python-pip git
     exit
+    git config --global http.sslverify false (The version of git with Ångström doesn't properly handle ssl auth with github so we turn it off.)
     git clone http://github.com/foosel/OctoPrint
     cd OctoPrint
     su
