@@ -9,6 +9,8 @@ You might have to play around with mjpg-streamer's [configuration parameters](ht
 * Creative Live Cam Optia AF on Raspberry Pi, tested by [daprice](https://github.com/daprice) (only seems to work at 10-30fps and may not work with certain USB hubs)
 * Creative Live! Cam Vista IM (VF0420) on BeagleBone Black, tested by [imrahil] (https://github.com/imrahil)
 * Logitech Quickcam E3500 on a Raspberry Pi, tested by [foosel](https://github.com/foosel)
+* Logitech Quickcam Pro 9000 on a Raspberry Pi, tested by [voxSchurman] (http://github.com/voxSchurman)
+  * default settings 640x480 pretty good.  First Video: http://youtu.be/32B-ezaCKe8
 * Logitech QuickCam Ultra Vision SE on a Raspberry Pi, tested by [fractalclockwork] (https://github.com/fractalclockwork)
 * Logitech Webcam C270 on a Raspberry Pi, tested by [stoneburner](https://github.com/stoneburner) & [foosel](https://github.com/foosel)
 * Logitech Webcam C310 on a Raspberry Pi, tested by [benhowes](https://github.com/benhowes), confirmed by [ryanturner](http://github.com/ryanturner)
