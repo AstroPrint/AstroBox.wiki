@@ -1,5 +1,3 @@
-## This is highly experimental!
-
 1. Install the current master branch of Octoprint on Raspbian using the instructions [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
 2. Install Cura on your Raspberry Pi
 ```
