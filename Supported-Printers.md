@@ -53,6 +53,8 @@ Tested and works
    * tested by [pokey9000](https://github.com/pokey9000).  Tantillus (printed) with Sanguinololu running Marlin on 1284P, RasPi / Raspian (also tested w/ Allwinner A10 based "MK802" and Debian).  250k works but only if autobaud is used.
 * RostockMax
    * tested by [daftscience](https://github.com/daftscience). Raspberry Pi with Raspian, Repetier Firmare on a RAMBo 1.0 board. Used a baudrate of 57600.
+   * tested my [mhackney](https://github.com/mhackney). Raspberry Pi with Raspian, Repetier Firmware on a RAMBo 1.1 board. Wifi setup on Raspberry Pi.Connect to printer at 230400 baud. 
+
 * Kossel 
    * tested by [mattschoenholz](https://github.com/mattschoenholz). 
    * [Delta fork of Marlin](https://github.com/jcrocholl/Marlin) running on Azteeg X3 @ 115200.
