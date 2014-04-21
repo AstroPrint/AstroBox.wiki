@@ -1,5 +1,7 @@
 1. Install the current master branch of Octoprint on Raspbian using the instructions [here](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-Raspbian)
 2. Install Cura on your Raspberry Pi
+
+*Hint: If you use a stable raspbian, you will have to update your gcc/g++ to a version from the testing repositories because CuraEngine uses -std=c++11.*
 ```
 cd  
 sudo apt-get install python-wxgtk2.8  
