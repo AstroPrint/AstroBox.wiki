@@ -9,7 +9,7 @@ You'll need to install `youtube-upload` first. Assuming you are on a Pi, this ca
     sudo apt-get install python-gdata
     wget http://youtube-upload.googlecode.com/files/youtube-upload-0.7.2.tgz   
     tar xfz youtube-upload-0.7.2.tgz
-    cd youtube-upload-0.7.2.tgz
+    cd youtube-upload-0.7.2
     sudo python setup.py install
 
 After that, you'll need to add the following event subscription to `events > systemCommandTrigger` in your `config.yaml`
