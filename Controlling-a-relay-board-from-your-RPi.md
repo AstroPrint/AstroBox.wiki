@@ -45,3 +45,7 @@ In our case we only need "gpio -g mode xx out/in". For example (in your config.y
        command: gpio mode 7 in
        confirm: You are about to turn off the printer.
        name: Turn off printer
+
+## Alternative solution
+
+If you have a computer PSU. A cheaper solution (probably) is to have one of the GPIO pins pull PS_ON (green wire on the ATX connector) low. I do this with an NPN transistor: The base is connected to the GPIO pin on the Raspberry Pi in series with a resistor (in my case 5kΩ, but it of course depends on what kind of transistor you are using). The collector is connected to PS_ON, and the emitter is connected to ground on the ATX (any black wire). The RPI and PSU need to have a common ground reference. By having a USB cable connect to the printer electronics, in my case Printrboard, they automatically share ground (maybe not an optimal solution, but it works fine for me!).
